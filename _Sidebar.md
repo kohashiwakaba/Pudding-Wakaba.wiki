@@ -2,7 +2,7 @@
 # Characters
 - [[Wakaba|wakaba]] (Tainted)
 - [[Shiori|shiori]] (Tainted)
-- Tsukasa (Tainted)
+- [[Tsukasa|tsukasa]] (Tainted)
 # Contents
 - Items
 - Challenges
