@@ -1,5 +1,7 @@
 # Wakaba : Character information
 
+![wakaba](https://user-images.githubusercontent.com/37092106/165889076-51919fe9-5411-49b9-afc9-987d9913a99d.png)
+
 Wakaba, from _Wakaba Girl - Hara Yui_ is both Lucky, or Unlucky girl, she was alone due to constant moving, later got happy days for getting friends.
 
 ## Traits
