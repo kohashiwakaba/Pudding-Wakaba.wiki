@@ -1,5 +1,6 @@
 # Tsukasa: Character information
 
+![tsukasa](https://user-images.githubusercontent.com/37092106/165889446-ee4496aa-e5b2-43c3-bcad-186e8a8c753c.png)
 Tsukasa, from _Tonikaku Kawaii - Hata Kenjiro_ is a mysterious girl with pink hair. She has different sense among others, maybe some secrets are hiding from her back.
 
 ## Traits
