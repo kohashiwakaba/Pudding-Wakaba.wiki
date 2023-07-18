@@ -21,7 +21,10 @@ _**Keys are her mind**_
 
 _**Book of Shiori**_
 - Some books have additional effects.
-- Extra effects can be initial, persistent until next book use, or both.
+- Additional Book of Shiori effects consists with Primary, and Secondary.
+  - Primary effects are instant effects that is activated along with original effect.
+  - Secondary effects are innate effect that affects player constantly. Especially Tear effects.
+  - Some items removes secondary effect, preventing advantage from previous effect.
 
 _**Birthright** - Trace for knowledge_
 - Halves key requirements for active items
