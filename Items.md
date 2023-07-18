@@ -92,34 +92,61 @@
 ## Tainted Wakaba Unlocks
 
 - **Book of Forgotten** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
+- Heals 1 red heart, 1 bone heart for all players
 
 ***
 
 - **Soul of Wakaba** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+- Generates Angel room in current floor.
+- Shows location of generated Angel room on the map.
+- If Angel room can't be generated, spawn an Angel room item.
 
 ***
 
 - **Soul of Wakaba?** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+- Generates Devil room in current floor.
+- Shows location of generated Devil room on the map.
+- If Devil room can't be generated, spawn a Devil room item.
 
 ***
 
 - **Clover Chest** - Defeat **Mega Satan** as Tainted Wakaba
+- Requires 1 key to open.
+- Spawns a collectible, or random pickups, along with 2 Lucky pennies, or 1 Golden penny.
 
 ***
 
 - **Black Joker** - Defeat **Ultra Greedier** as Tainted Wakaba
+- While held, prevents Angel room to be spawned.
+  - This includes Eucharist, Sacrifice rooms, etc.
+- On use, teleports to Devil room.
+- Holding both White and Black Joker sets Devil/Angel room chance to 100%.
+  - Wakaba's Blessing + Black Joker, or Wakaba's Nemesis + Whiter Joker also counts.
 
 ***
 
 - **Eat Heart** - Defeat **Delirium** as Tainted Wakaba
+- Only can be charged by damaging enemies.
+- On use, Spawn Q3~Q4 item.
+  - Q4 chance is increased for extra charges. 2 full charges will guarantee Q4 item.
+  - consumes all charges on use.
 
 ***
 
 - **Bitcoin II** - Defeat **Mother** as Tainted Wakaba
+- All stats are shuffled on room enter.
+- All consumables are shuffled.
 
 ***
 
 - **Wakaba's Nemesis** - Defeat **The Beast** as Tainted Wakaba
+- Prevents Q4 items to be spawned.
+- Q3 items have 50% chance to be rerolled.
+- Prevents Angel room to be spawned.
+- Prevents Penalty effects from damage.
+  - This includes not only Devil/Angel chance reduction, also Paschal Candle, Perfection, Damocles, etc.
+- Getting an item grants temporary damage ups, but reduces other stats permanently.
+- Increases chance of getting Cracked Key.
 
 ***
 
