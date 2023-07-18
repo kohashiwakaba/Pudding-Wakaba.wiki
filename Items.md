@@ -92,14 +92,179 @@
 ## Tainted Wakaba Items
 
 ## Shiori Items
+- **Hard Book** - Defeat Mom's Heart in Hard Mode as Shiori
+
+***
+
+- **Book of Focus** - Defeat **Satan** as Shiori
+
+***
+
+- **Shiori's Bottle of Runes** - Defeat **???** as Shiori
+
+***
+
+- **Grimreaper Defender** - Defeat **The Lamb** as Shiori
+
+***
+
+- **Unknown Bookmark** - Defeat **Boss Rush** as Shiori
+
+***
+
+- **Book of Trauma** - Defeat **Hush** as Shiori
+
+***
+
+- **Book of the Fallen** - Defeat **Mega Satan** as Shiori
+
+***
+
+- **Magnet Heaven** - Defeat **Ultra Greed** as Shiori
+
+***
+
+- **Ribbon of Determination** - Defeat **Ultra Greedier** as Shiori
+
+***
+
+- **Book of Silence** - Defeat **Delirium** as Shiori
+
+***
+
+- **Vintage Threat** - Defeat **Mother** as Shiori
+
+***
+
+- **Book of the God** - Defeat **The Beast** as Shiori
+
+***
+
+- **Book of Shiori** - **Earn all 12 completion marks in Hard Mode as Shiori**
 
 ## Tainted Shiori Items
 
 ## Tsukasa Items
 
+- **Murasame** - Defeat Mom's Heart in Hard Mode as Tsukasa
+
+***
+
+- **Nasa Lover** - Defeat **Isaac** as Tsukasa
+
+***
+
+- **Beetlejuice** - Defeat **Satan** as Tsukasa
+
+***
+
+- **Red Corruption** - Defeat **???** as Tsukasa
+
+***
+
+- **Power Bomb** - Defeat **The Lamb** as Tsukasa
+
+***
+
+- **Concentration** - Defeat **Boss Rush** as Tsukasa
+
+***
+
+- **Range System OS** - Defeat **Hush** as Tsukasa
+
+***
+
+- **Plasma Beam** - Defeat **Mega Satan** as Tsukasa
+
+***
+
+- **Arcane Crystal** - Defeat **Ultra Greed** as Tsukasa
+
+***
+
+- **Advanced Crystal** - Defeat **Ultra Greed** as Tsukasa
+
+***
+
+- **Mystic Crystal** - Defeat **Ultra Greed** as Tsukasa
+
+***
+
+- **Question Block** - Defeat **Ultra Greedier** as Tsukasa
+
+***
+
+- **New Year Eve's Bomb** - Defeat **Delirium** as Tsukasa
+
+***
+
+- **Phantom Cloak** - Defeat **Mother** as Tsukasa
+
+***
+
+- **Magma Blade** - Defeat **The Beast** as Tsukasa
+
+***
+
+- **Lunar Stone** - **Earn all 12 completion marks in Hard Mode as Tsukasa**
+
 ## Tainted Tsukasa Items
 
 ## Richer Items
+
+- **Firefly Lighter** - Defeat Mom's Heart in Hard Mode as Richer
+
+***
+
+- **Sweets Catalog** - Defeat **Isaac** as Richer
+
+***
+
+- **Anti Balance** - Defeat **Satan** as Richer
+
+***
+
+- **Double Invader** - Defeat **???** as Richer
+
+***
+
+- **Venom Incantation** - Defeat **The Lamb** as Richer
+
+***
+
+- **Bunny Parfait** - Defeat **Boss Rush** as Richer
+
+***
+
+- **Richer's Uniform** - Defeat **Hush** as Richer
+
+***
+
+- **3D Printer** - Defeat **Mega Satan** as Richer
+
+***
+
+- **Clensing Foam** - Defeat **Ultra Greed** as Richer
+
+***
+
+- **Lil Richer** - Defeat **Ultra Greedier** as Richer
+
+***
+
+- **Prestige Pass** - Defeat **Delirium** as Richer
+
+***
+
+- **Cunning Paper** - Defeat **Mother** as Richer
+
+***
+
+- **Self Burning** - Defeat **The Beast** as Richer
+
+***
+
+- **Rabbit Ribbon** - **Earn all 12 completion marks in Hard Mode as Richer**
 
 ## Tainted Richer Items
 
