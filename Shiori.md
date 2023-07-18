@@ -1,4 +1,5 @@
 # Shiori: Character information
+![profile_paper_02_shiori](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c8c3226f-9fd5-412c-a5ee-5f7fe03033ea)
 
 Shiori, from _The World God only Knows - Wakagi Tamaki_ is a bookworm librarian. She was tend to be silent, but opened her mind with certain events.
 
