@@ -33,3 +33,20 @@ _**Rabbit Ribbon Curses**_
 _**Birthright** - No Curses, Longer Sweets_
 - Items granted by Sweets Catalog lasts whole floor, rather than current room.
 - Prevents curses.
+
+## Unlocks
+
+- **Firefly Lighter** - Defeat Mom's Heart in Hard Mode as Richer
+- **Sweets Catalog** - Defeat **Isaac** as Richer
+- **Anti Balance** - Defeat **Satan** as Richer
+- **Double Invader** - Defeat **???** as Richer
+- **Venom Incantation** - Defeat **The Lamb** as Richer
+- **Bunny Parfait** - Defeat **Boss Rush** as Richer
+- **Richer's Uniform** - Defeat **Hush** as Richer
+- **3D Printer** - Defeat **Mega Satan** as Richer
+- **Clensing Foam** - Defeat **Ultra Greed** as Richer
+- **Lil Richer** - Defeat **Ultra Greedier** as Richer
+- **Prestige Pass** - Defeat **Delirium** as Richer
+- **Cunning Paper** - Defeat **Mother** as Richer
+- **Self Burning** - Defeat **The Beast** as Richer
+- **Rabbit Ribbon** - **Earn all 12 completion marks in Hard Mode as Richer**
