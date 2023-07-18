@@ -32,18 +32,19 @@
 
 ***
 
-- **Wakaba's Dream Card** - Card (8 mimic charges) / Defeat **Boss Rush** as Wakaba
+![dreamcard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/1b7592e4-992d-4506-ac2b-80cd315b75ff)
+**Wakaba's Dream Card** - Card (8 mimic charges) / Defeat **Boss Rush** as Wakaba
 - Spawns a collectible for no cost.
 
 ***
 
-- **Color Joker** - Card (6 mimic charges) Defeat **Hush** as Wakaba
+![colorjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8a3033a5-5c57-45e9-8b2d-49b2d03f4956)**Color Joker** - Card (6 mimic charges) Defeat **Hush** as Wakaba
 - Sets Broken Hearts to 6.
 - Spawns 3 collectibles and 8 cards.
 
 ***
 
-- **White Joker** - Card (2 mimic charges) Defeat **Mega Satan** as Wakaba
+![whitejoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/093121ff-b456-4746-ac79-7bf03d6f35e4)**White Joker** - Card (2 mimic charges) Defeat **Mega Satan** as Wakaba
 - While held, prevents Devil room to be spawned.
 - On use, teleports to Angel room.
 - Holding both White and Black Joker sets Devil/Angel room chance to 100%.
@@ -58,7 +59,7 @@
 
 ***
 
-- **Crane Card** - Card (8 mimic charges) Defeat **Ultra Greedier** as Wakaba
+![cranecard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c4bc57fa-c49c-4329-8ad9-c33f8c6ba19d)**Crane Card** - Card (8 mimic charges) Defeat **Ultra Greedier** as Wakaba
 - Spawns Crane Game machine.
 
 ***
@@ -69,7 +70,7 @@
 
 ***
 
-- **Confessional Card** - Card (8 mimic charges) Defeat **Mother** as Wakaba
+![confessionalcard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b7a37b23-3861-448f-9078-133f3d9f1555)**Confessional Card** - Card (8 mimic charges) Defeat **Mother** as Wakaba
 - Spawns Confessional booth.
 
 ***
@@ -91,32 +92,33 @@
 
 ## Tainted Wakaba Unlocks
 
-- **Book of Forgotten** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
+![bookofforgotten](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7e6e2d27-7599-4f38-bf10-9bbedbd3c855)**Book of Forgotten** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
 - Heals 1 red heart, 1 bone heart for all players
 
 ***
 
-- **Soul of Wakaba** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+![soulofwakaba](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a4cc29a4-7f8a-41a4-8285-a5a58ce665e9)**Soul of Wakaba** - Defeat **Boss Rush, Hush** as Tainted Wakaba
 - Generates Angel room in current floor.
 - Shows location of generated Angel room on the map.
 - If Angel room can't be generated, spawn an Angel room item.
 
 ***
 
-- **Soul of Wakaba?** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+![soulofwakaba2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/19c32f94-2f6c-40b0-bdb9-7a75fa305cb1)**Soul of Wakaba?** - Defeat **Boss Rush, Hush** as Tainted Wakaba
 - Generates Devil room in current floor.
 - Shows location of generated Devil room on the map.
 - If Devil room can't be generated, spawn a Devil room item.
 
 ***
 
-- **Clover Chest** - Defeat **Mega Satan** as Tainted Wakaba
+![cloverchest](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8fb5e990-ce91-4603-bbfa-7a6b1d952f83)
+**Clover Chest** - Defeat **Mega Satan** as Tainted Wakaba
 - Requires 1 key to open.
 - Spawns a collectible, or random pickups, along with 2 Lucky pennies, or 1 Golden penny.
 
 ***
 
-- **Black Joker** - Defeat **Ultra Greedier** as Tainted Wakaba
+![blackjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/03263f21-92fc-4a3d-b063-15b4eaedb7f1)**Black Joker** - Defeat **Ultra Greedier** as Tainted Wakaba
 - While held, prevents Angel room to be spawned.
   - This includes Eucharist, Sacrifice rooms, etc.
 - On use, teleports to Devil room.
@@ -125,7 +127,7 @@
 
 ***
 
-- **Eat Heart** - Defeat **Delirium** as Tainted Wakaba
+![eatheart](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/064e5f0c-ce38-48db-972c-40d8e61fdc03)**Eat Heart** - Defeat **Delirium** as Tainted Wakaba
 - Only can be charged by damaging enemies.
 - On use, Spawn Q3~Q4 item.
   - Q4 chance is increased for extra charges. 2 full charges will guarantee Q4 item.
@@ -133,13 +135,13 @@
 
 ***
 
-- **Bitcoin II** - Defeat **Mother** as Tainted Wakaba
+![bitcoin2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b14922aa-1caa-4f39-8a9d-d85cd388e642)**Bitcoin II** - Defeat **Mother** as Tainted Wakaba
 - All stats are shuffled on room enter.
 - All consumables are shuffled.
 
 ***
 
-- **Wakaba's Nemesis** - Defeat **The Beast** as Tainted Wakaba
+![wakabanemesis](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2a1d792b-6c9c-4212-b437-031fd332d3fc)**Wakaba's Nemesis** - Defeat **The Beast** as Tainted Wakaba
 - Prevents Q4 items to be spawned.
 - Q3 items have 50% chance to be rerolled.
 - Prevents Angel room to be spawned.
