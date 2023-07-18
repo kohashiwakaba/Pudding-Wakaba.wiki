@@ -49,6 +49,15 @@ Secondary Shiori effects can be invalidated from two cases, from callbacks, or f
 - ```false``` : Prevents changing Secondary Shiori effect. Skips later callback executions, ```wakaba.Callback.POST_CHANGE_SHIORI_EFFECT``` will be called as previous effect.
 - ```CollectibleType``` : Hijacks Secondary Shiori effect into different item. The last callback to return a valid return value wins out and overwrites previous callbacks' return values
 
+This code invalidates secondary Shiori effect:
+```lua
+function wakaba:PreShiori_BookofFocus(_, rng, player, useflag, slot, vardata)
+	-- Book of Focus disables secondary Shiori effect
+	return true
+end
+wakaba:AddCallback(wakaba.Callback.PRE_CHANGE_SHIORI_EFFECT, wakaba.PreShiori_BookofFocus, wakaba.Enums.Collectibles.BOOK_OF_FOCUS)
+```
+
 ### From Functions
 To change secondary Shiori effect, simply call this function:
 ```lua
