@@ -5,19 +5,21 @@ Tsukasa, from _Tonikaku Kawaii - Hata Kenjiro_ is a mysterious girl with pink ha
 
 ## Traits
 _**Base stats**_
-- Damage multiplier : 0.5x
+- Damage multiplier : 0.65x
+- Fire Rate : +1.2
 
 _**Starting items**_
-- 3 Random Books
-- 12 Keys
+- Lunar Stone (innate)
+- Concentration (innate)
 
 _**Electric Otaku**_
 - Tsukasa starts with short range lasers.
 - Tsukasa's lasers penetrates objects.
 - Tsukasa's lasers' range depends on her Range stat.
+- Tsukasa can shoot full-ranged lasers if she gets Technology, or Brimstone.
 
 _**Isaac Cartridge**_
-- Tsukasa can only see old items, from TboI ~ TboI:Rebirth.
+- Tsukasa can only see old items, from TboI ~ TboI:Rebirth, and modded items.
 - Due to this nature, Planetariums are useless for her normally.
 - Birthright is an exception to this.
 
@@ -29,7 +31,7 @@ _**Lunar Stone**_
   - While deactivated, Lunar Stone emits poison gas that damages enemies.
 - Getting Soul Hearts will recover it, and will make reactivate.
 - Tsukasa has infinite lives as long as she holds Lunar Stone
-  - Tsukasa gets game over when Lunar Stone's gauge gets 0%.
+  - **Tsukasa gets game over when Lunar Stone's gauge gets 0%.**
 
 _**Concentration**_
 - Tsukasa cannot pick up Lil' Batteries for charging active items
@@ -43,21 +45,20 @@ _**Birthright** - Brighter Luna_
 - Extends max Lunar gauge to 200%
 
 ## Unlocks
-_Note : Tsukasa unlocks are not finished! All items below can be accessed regardless of unlock if available._
 
 - **Murasame** - Defeat Mom's Heart in Hard Mode as Tsukasa
-- ~~**Nasa Lover** - Defeat **Isaac** as Tsukasa~~
-- ~~**Beetlejuice** - Defeat **Satan** as Tsukasa~~
-- ~~**Total Corruption** - Defeat **???** as Tsukasa~~
-- ~~**Power Bomb** - Defeat **The Lamb** as Tsukasa~~
+- **Nasa Lover** - Defeat **Isaac** as Tsukasa
+- **Beetlejuice** - Defeat **Satan** as Tsukasa
+- **Red Corruption** - Defeat **???** as Tsukasa
+- **Power Bomb** - Defeat **The Lamb** as Tsukasa
 - **Concentration** - Defeat **Boss Rush** as Tsukasa
 - **Range System OS** - Defeat **Hush** as Tsukasa
-- ~~**Sunflower Beam** - Defeat **Mega Satan** as Tsukasa~~
+- **Plasma Beam** - Defeat **Mega Satan** as Tsukasa
 - **Arcane Crystal** - Defeat **Ultra Greed** as Tsukasa
 - **Advanced Crystal** - Defeat **Ultra Greed** as Tsukasa
 - **Mystic Crystal** - Defeat **Ultra Greed** as Tsukasa
 - **Question Block** - Defeat **Ultra Greedier** as Tsukasa
 - **New Year Eve's Bomb** - Defeat **Delirium** as Tsukasa
 - **Phantom Cloak** - Defeat **Mother** as Tsukasa
-- ~~**???** - Defeat **The Beast** as Tsukasa~~(Not even decided, original item that was supposed to be here has been moved)
+- **Magma Blade** - Defeat **The Beast** as Tsukasa
 - **Lunar Stone** - **Earn all 12 completion marks in Hard Mode as Tsukasa**
