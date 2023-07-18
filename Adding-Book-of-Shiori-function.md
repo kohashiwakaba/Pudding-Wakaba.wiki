@@ -43,8 +43,16 @@ Parameters passed are same as ModCallbacks.MC_USE_ITEM.
 
 ## Hijacking, or invalidating secondary Shiori effect.
 Secondary Shiori effects can be invalidated from two cases, from callbacks, or from functions.
-- **From Callbacks** :  ```wakaba.Callback.PRE_CHANGE_SHIORI_EFFECT``` is Called from ModCallbacks.MC_USE_ITEM before changing Shiori's secondary effect. if non-nil value is returned, one of following values can be set for extra functionality:
+### From Callbacks
+```wakaba.Callback.PRE_CHANGE_SHIORI_EFFECT``` is Called from ModCallbacks.MC_USE_ITEM before changing Shiori's secondary effect. if non-nil value is returned, one of following values can be set for extra functionality:
 - ```true``` : Invalidates Secondary Shiori effect. Skips later callback executions AND all ```wakaba.Callback.POST_CHANGE_SHIORI_EFFECT``` callback functions.
 - ```false``` : Prevents changing Secondary Shiori effect. Skips later callback executions, ```wakaba.Callback.POST_CHANGE_SHIORI_EFFECT``` will be called as previous effect.
 - ```CollectibleType``` : Hijacks Secondary Shiori effect into different item. The last callback to return a valid return value wins out and overwrites previous callbacks' return values
+
+### From Functions
+To change secondary Shiori effect, simply call this function:
+```lua
+wakaba:setShioriFlag(player, CollectibleType)
+```
+Setting CollectibleType param to nil will invalidate secondary effect.
 
