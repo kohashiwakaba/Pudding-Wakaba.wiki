@@ -1,6 +1,6 @@
 ## Default Items
 
-## Wakaba Items
+## Wakaba Unlocks
 
 ![clover](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e47f62e9-d27c-46ae-a771-01b5396e1218) **Clover** - Trinket / Defeat Mom's Heart in Hard Mode as Wakaba
 - Luck way up
@@ -89,9 +89,43 @@
 ***
 
 
-## Tainted Wakaba Items
+## Tainted Wakaba Unlocks
 
-## Shiori Items
+- **Book of Forgotten** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
+
+***
+
+- **Soul of Wakaba** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+
+***
+
+- **Soul of Wakaba?** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+
+***
+
+- **Clover Chest** - Defeat **Mega Satan** as Tainted Wakaba
+
+***
+
+- **Black Joker** - Defeat **Ultra Greedier** as Tainted Wakaba
+
+***
+
+- **Eat Heart** - Defeat **Delirium** as Tainted Wakaba
+
+***
+
+- **Bitcoin II** - Defeat **Mother** as Tainted Wakaba
+
+***
+
+- **Wakaba's Nemesis** - Defeat **The Beast** as Tainted Wakaba
+
+***
+
+
+## Shiori Unlocks
+
 - **Hard Book** - Defeat Mom's Heart in Hard Mode as Shiori
 
 ***
@@ -142,9 +176,39 @@
 
 - **Book of Shiori** - **Earn all 12 completion marks in Hard Mode as Shiori**
 
-## Tainted Shiori Items
+***
 
-## Tsukasa Items
+## Tainted Shiori Unlocks
+
+- **Bookmark Bag** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
+
+***
+
+- **Soul of Shiori** - Defeat **Boss Rush, Hush** as Tainted Shiori
+
+***
+
+- **Shiori's Valut** - Defeat **Mega Satan** as Tainted Shiori
+
+***
+
+- **Queen of Spades** - Defeat **Ultra Greedier** as Tainted Shiori
+
+***
+
+- **Book of Conquest** - Defeat **Delirium** as Tainted Shiori
+
+***
+
+- **Ring of Jupiter** - Defeat **Mother** as Tainted Shiori
+
+***
+
+- **Minerva's Aura** - Defeat **The Beast** as Tainted Shiori
+
+***
+
+## Tsukasa Unlocks
 
 - **Murasame** - Defeat Mom's Heart in Hard Mode as Tsukasa
 
@@ -208,9 +272,47 @@
 
 - **Lunar Stone** - **Earn all 12 completion marks in Hard Mode as Tsukasa**
 
-## Tainted Tsukasa Items
+***
 
-## Richer Items
+## Tainted Tsukasa Unlocks
+
+- **Isaac Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+
+***
+
+- **Afterbirth Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+
+***
+
+- **Repentance Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+
+***
+
+- **Soul of Tsukasa** - Defeat **Boss Rush, Hush** as Tainted Tsukasa
+
+***
+
+- **Easter Egg** - Defeat **Mega Satan** as Tainted Tsukasa
+
+***
+
+- **Return Token** - Defeat **Ultra Greedier** as Tainted Tsukasa
+
+***
+
+- **Flash Shift** - Defeat **Delirium** as Tainted Tsukasa
+
+***
+
+- **Siren's Badge** - Defeat **Mother** as Tainted Tsukasa
+
+***
+
+- **Elixir of Life** - Defeat **The Beast** as Tainted Tsukasa
+
+***
+
+## Richer Unlocks
 
 - **Firefly Lighter** - Defeat Mom's Heart in Hard Mode as Richer
 
@@ -266,6 +368,96 @@
 
 - **Rabbit Ribbon** - **Earn all 12 completion marks in Hard Mode as Richer**
 
-## Tainted Richer Items
+***
 
-## Challenge Items
+## Tainted Richer Unlocks
+
+- **Star Reversal** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
+
+***
+
+- **Soul of Richer** - Defeat **Boss Rush, Hush** as Tainted Richer
+
+***
+
+- **Crystal Restock Machine** - Defeat **Mega Satan** as Tainted Richer
+
+***
+
+- **Trial Stew** - Defeat **Ultra Greedier** as Tainted Richer
+
+***
+
+- **Water-Flame** - Defeat **Delirium** as Tainted Richer
+
+***
+
+- **(Placeholder)** - Defeat **Mother** as Tainted Richer
+
+***
+
+- **The Winter Albireo** - Defeat **The Beast** as Tainted Richer
+
+***
+
+## Challenge Unlocks
+
+- **Eye of Clock** - Complete **[w01] Electric Disorder**
+
+***
+
+- **Plumy** - Complete **[w02] Berry Best Friend**
+
+***
+
+- **Delimiter** - Complete **[w04] Mine Stuff**
+
+***
+
+- **Neko Figure** - Complete **[w05] Black Neko Dreams**
+
+***
+
+- **Micro Doppelganger** - Complete **[w06] Doppelganger**
+
+***
+
+- **Dimension Cutter** - Complete **[w07] Delirium**
+
+***
+
+- **Lil Wakaba** - Complete **[w08] Sisters from Beyond**
+
+***
+
+- **Executioner** - Complete **[w10] Blah**
+
+***
+
+- **Apollyon Crisis** - Complete **[w11] Apollyon Crisis**
+
+***
+
+- **Isekai Definition** - Complete **[w12] Delivery System**
+
+***
+
+- **Balance ecnalaB** - Complete **[w13] Calculation**
+
+***
+
+- **Lil Mao** - Complete **[w14] Hold Me**
+
+***
+
+- **Richer's Flipper** - Complete **[w15] Even or Odd**
+
+***
+
+- **Eden's Sticky Note** - Complete **[w98] Hyper Random**
+
+***
+
+- **Wakaba's Double Dreams** - Complete **[w99] True Purist Girl**
+
+***
