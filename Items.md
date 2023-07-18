@@ -276,66 +276,116 @@
 ## Tsukasa Unlocks
 
 - **Murasame** - Defeat Mom's Heart in Hard Mode as Tsukasa
+- Guarantees Devil/Angel room to be spawned.
+- Allows Angel rooms even after devil deals.
 
 ***
 
 - **Nasa Lover** - Defeat **Isaac** as Tsukasa
+- Shoots electric tears.
+- Allows other familiars to shoot electric tears.
 
 ***
 
 - **Beetlejuice** - Defeat **Satan** as Tsukasa
+- Reveals all pills.
+- On use, changes some pill effects.
 
 ***
 
 - **Red Corruption** - Defeat **???** as Tsukasa
+- Removes Curse of the Lost and reveals special room locations on the map.
+- On new floor, extra room are created nearby special rooms.
+- All special rooms are considered as red rooms.
+  - This allows challenge rooms without health conditions.
 
 ***
 
 - **Power Bomb** - Defeat **The Lamb** as Tsukasa
+- Damages all enemies in the room.
+- Breaks all doors and objects.
+- Pulls pickups towards explosion point.
 
 ***
 
 - **Concentration** - Defeat **Boss Rush** as Tsukasa
+- Prevents batteries to be picked up.
+- Hold Ctrl key to enter concentration mode.
+  - While in concentration, Isaac cannot move and takes double amount of damage.
+  - Finishing concentration grants range up, and fully charges active items.
+  - Repeating concentration increases charge time and extra range. Clearing room reduces the count.
 
 ***
 
 - **Range System OS** - Defeat **Hush** as Tsukasa
+- Massive range down, damage up.
 
 ***
 
 - **Plasma Beam** - Defeat **Mega Satan** as Tsukasa
+- All Isaac's attacks deal 1.25x laser damage.
+- Prior laser damage ignores enemies' armor.
 
 ***
 
 - **Arcane Crystal** - Defeat **Ultra Greed** as Tsukasa
+- Grants Homing tears, and damage up.
+- 70% chance to deal extra damage.
 
 ***
 
 - **Advanced Crystal** - Defeat **Ultra Greed** as Tsukasa
+- Grants Piercing tears, and damage up.
+- 25% chance to ignore enemy's armor.
 
 ***
 
 - **Mystic Crystal** - Defeat **Ultra Greed** as Tsukasa
+- Grants Glowing tears, and damage up.
+- Getting soul hearts beyond limit activates Holy Card effect (Max 5)
 
 ***
 
 - **Question Block** - Defeat **Ultra Greedier** as Tsukasa
+- While held, Isaac's damage system changes into Super Mario's one.
+  - Lost Form > Normal Form > Magic Mushroom.
+- Using the item has a chance to spawn item.
 
 ***
 
 - **New Year Eve's Bomb** - Defeat **Delirium** as Tsukasa
+- All explosions ignore enemies' armor.
+- Explosions already ignored armor deal 2x damage.
+- Using Hold as Tainted ??? consumes 3 Poops and holds a bomb.
+  - Can use Hold only when less than 3 Poops.
 
 ***
 
 - **Phantom Cloak** - Defeat **Mother** as Tsukasa
+- Makes Isaac invisible for short time.
+  - All enemies targeting Isaac will be confused while Isaac is invisible.
+  - Still can take damage even while in invisible.
+- Moving or firing tears reduces time faster.
+  - Timer only can be recharged by moving or firing. Cannot use until fully charged.
+- Opens challenge room doors while in invisible.
 
 ***
 
 - **Magma Blade** - Defeat **The Beast** as Tsukasa
+- Slashes fire blade on tear attack.
+- +100% Damage multiplier for non-tear attacks
 
 ***
 
 - **Lunar Stone** - **Earn all 12 completion marks in Hard Mode as Tsukasa**
+- Reduces heart container limit to 8.
+- Grants additional Lunar gauge that gives Damage, Tears up that scales with it.
+- If damage is taken, Lunar Stone deactivates and lunar gauge starts deplete.
+  - Soul hearts are automatically used for recover lunar gauge.
+- Unlimited lives as long as Isaac holds Lunar Stone.
+- Lunar Stone is removed when gauge depletes.
+- Prevents Penalty effects from damage.
+  - This includes not only Devil/Angel chance reduction, also Paschal Candle, Perfection, Damocles, etc.
 
 ***
 
