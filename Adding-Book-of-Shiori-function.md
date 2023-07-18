@@ -6,7 +6,7 @@ if wakaba and wakaba.version then
 	--do something
 end
 ```
-Keep in mind that Checking only ```wakaba``` varaible will NOT fully access P&W functions.
+Keep in mind that Checking only ```wakaba``` varaible will NOT have full access for P&W functions.
 
 Book of Shiori has two extra effects by using active items:
 - Primary effect is the extra effect that is activated along with original active item effect.
