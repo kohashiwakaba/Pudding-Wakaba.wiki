@@ -3,6 +3,7 @@
 - [[Wakaba|wakaba]] (Tainted)
 - [[Shiori|shiori]] (Tainted)
 - [[Tsukasa|tsukasa]] (Tainted)
+- [[Richer|richer]] (Tainted)
 # Contents
 - Items
 - Challenges
