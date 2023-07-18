@@ -1,11 +1,12 @@
 As ```v103-Richer```, Book of Shiori function got refactored using Isaac v1.7.9 standards. Modders can add Book of Shiori interactions by adding Callbacks.
 
 ALL callbacks should be checked through two conditions:
-```
+```lua
 if wakaba and wakaba.version then
 	--do something
 end
 ```
+Keep in mind that Checking only ```wakaba``` varaible will NOT fully access P&W functions.
 
 Book of Shiori has two extra effects by using active items:
 - Primary effect is the extra effect that is activated along with original active item effect.
