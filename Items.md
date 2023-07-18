@@ -154,54 +154,79 @@
 ## Shiori Unlocks
 
 - **Hard Book** - Defeat Mom's Heart in Hard Mode as Shiori
+- Taking damage has a chance to spawn a book item.
+  - The Trinket is removed after spawning.
+  - Sacrifice room spikes have 100% chance to spawn.
 
 ***
 
 - **Book of Focus** - Defeat **Satan** as Shiori
+- On use, weakens all enemies in the room.
+- While active, Isaac grants homing + spectral tears and Damage, Tears up while standing, but also takes at least 2 hearts of damage.
 
 ***
 
 - **Shiori's Bottle of Runes** - Defeat **???** as Shiori
+- On use, gives Isaac random rune.
 
 ***
 
 - **Grimreaper Defender** - Defeat **The Lamb** as Shiori
+- On use, prevents lethal damage without extra lives and reduces damage taken.
 
 ***
 
 - **Unknown Bookmark** - Defeat **Boss Rush** as Shiori
+- Activates random book effect.
+- Effects are chosen between 5 books.
+  - These books are predefined per game.
 
 ***
 
 - **Book of Trauma** - Defeat **Hush** as Shiori
+- Explodes Tears into explosive + 4-way brimstone lasers. (up to 10 tears)
+- Isaac is immune to this explosion.
 
 ***
 
 - **Book of the Fallen** - Defeat **Mega Satan** as Shiori
+- On use, Spawns 3 Purtatory ghosts.
+- On death while held, Revives as blindfold. Isaac gets massive damage up, but can no longer change active items.
+  - On use after revival, spawns 10 Hungry Soul ghosts.
 
 ***
 
 - **Magnet Heaven** - Defeat **Ultra Greed** as Shiori
+- Pulls most pickups instantly.
 
 ***
 
 - **Ribbon of Determination** - Defeat **Ultra Greedier** as Shiori
+- Prevents lethal damage, but every damage has a chance to force drop the trinket.
 
 ***
 
 - **Book of Silence** - Defeat **Delirium** as Shiori
+- Erases all projectiles.
 
 ***
 
 - **Vintage Threat** - Defeat **Mother** as Shiori
+- On death, revives as Tainted Shiori.
+- After revival, grants 4 Damocles swords.
+  - After taking penalty Damage, The sword falls immediately, kills her instantly, ends the game REGARDLESS OF EXTRA LIVES OR REMANING PLAYERS!
 
 ***
 
 - **Book of the God** - Defeat **The Beast** as Shiori
+- On death, revives as an angel.
+- After revival, grants an aura tears(no homing), but every damage adds a Broken Heart.
 
 ***
 
 - **Book of Shiori** - **Earn all 12 completion marks in Hard Mode as Shiori**
+- Buffs some book items.
+- Spawns a random book item on starting room.
 
 ***
 
