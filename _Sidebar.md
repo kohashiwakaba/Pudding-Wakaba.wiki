@@ -5,7 +5,7 @@
 - [[Tsukasa|tsukasa]] ([[Tainted|Tainted Tsukasa]])
 - [[Richer|richer]] ([[Tainted|Tainted Richer]])
 # Contents
-- Items
+- [[Items|Items]]
 - Challenges
 - Curses
 # Configurations
