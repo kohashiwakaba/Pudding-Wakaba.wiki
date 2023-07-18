@@ -29,7 +29,8 @@ _**Wakaba's Blessing**_
 
 _**Birthright** - True Pure Girl_
 - Extends Wakaba's heart limit by 1.
-- Allows getting Angel rooms in ALL floors except for Blue Womb.
+- Allows getting Angel rooms in **ALL** floors.
+  - In Blue Womb or Home, Angel room door will appear in starting room.
 
 ## Unlocks
 - **Clover** - Defeat Mom's Heart in Hard Mode as Wakaba
@@ -44,5 +45,5 @@ _**Birthright** - True Pure Girl_
 - **Crane Card** - Defeat **Ultra Greedier** as Wakaba
 - **Wakaba's Uniform** - Defeat **Delirium** as Wakaba
 - **Confessional Card** - Defeat **Mother** as Wakaba
-- **Return Postage** - Defeat **The Beast** as Wakaba
+- **Return Postage?** - Defeat **The Beast** as Wakaba
 - **Wakaba's Blessing** - **Earn all 12 completion marks in Hard Mode as Wakaba**
