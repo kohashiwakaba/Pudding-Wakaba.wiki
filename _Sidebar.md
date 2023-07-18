@@ -9,6 +9,9 @@
 - Curses
 # Configurations
 
+# API Docs
+- [[Book of Shiori|Adding Book of Shiori function]]
+
 ***
 
 # 캐릭터
