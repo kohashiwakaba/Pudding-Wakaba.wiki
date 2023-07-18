@@ -233,30 +233,41 @@
 ## Tainted Shiori Unlocks
 
 - **Bookmark Bag** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
+- Every room has a chance to get on-time book item.
+- The book item disappears on room change.
 
 ***
 
 - **Soul of Shiori** - Defeat **Boss Rush, Hush** as Tainted Shiori
+- Heals 2 red hearts, and gains random secondary Book of Shiori effect.
 
 ***
 
 - **Shiori's Valut** - Defeat **Mega Satan** as Tainted Shiori
+- Consumes 12 keys to open.
+- Spawns a displayed collectible and extra reward.
 
 ***
 
 - **Queen of Spades** - Defeat **Ultra Greedier** as Tainted Shiori
+- Spawns 3~26 keys.
 
 ***
 
 - **Book of Conquest** - Defeat **Delirium** as Tainted Shiori
+- Conquers all non-boss enemies in current room.
+  - Also conquers boss with Car Battery.
 
 ***
 
 - **Ring of Jupiter** - Defeat **Mother** as Tainted Shiori
+- All stats up for all players.
 
 ***
 
 - **Minerva's Aura** - Defeat **The Beast** as Tainted Shiori
+- Grants Homing and tears, damage up for Isaac and nearby players.
+- Heals nearby friendly enemies and familiars.
 
 ***
 
