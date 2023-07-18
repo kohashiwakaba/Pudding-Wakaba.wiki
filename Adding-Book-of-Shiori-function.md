@@ -1,5 +1,12 @@
 As ```v103-Richer```, Book of Shiori function got refactored using Isaac v1.7.9 standards. Modders can add Book of Shiori interactions by adding Callbacks.
 
+ALL callbacks should be checked through two conditions:
+```
+if wakaba and wakaba.version then
+	--do something
+end
+```
+
 Book of Shiori has two extra effects by using active items:
 - Primary effect is the extra effect that is activated along with original active item effect.
 - Secondary effect is the innate effect that is activated until Shiori uses another active item. Secondary can be invalidated, or kept intact with some items.
@@ -64,4 +71,6 @@ To change secondary Shiori effect, simply call this function:
 wakaba:setShioriFlag(player, CollectibleType)
 ```
 Setting CollectibleType param to nil will invalidate secondary effect.
+
+## Legacy methods
 
