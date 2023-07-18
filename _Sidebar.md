@@ -1,9 +1,9 @@
 # Home
 # Characters
-- [[Wakaba|wakaba]] (Tainted)
-- [[Shiori|shiori]] (Tainted)
-- [[Tsukasa|tsukasa]] (Tainted)
-- [[Richer|richer]] (Tainted)
+- [[Wakaba|wakaba]] ([[Tainted|Tainted Wakaba]])
+- [[Shiori|shiori]] ([[Tainted|Tainted Shiori]])
+- [[Tsukasa|tsukasa]] ([[Tainted|Tainted Tsukasa]])
+- [[Richer|richer]] ([[Tainted|Tainted Richer]])
 # Contents
 - Items
 - Challenges
