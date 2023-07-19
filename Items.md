@@ -448,58 +448,79 @@
 ## Richer Unlocks
 
 - **Firefly Lighter** - Defeat Mom's Heart in Hard Mode as Richer
+- Range, luck up
+- Curse of Darkness immunity
 
 ***
 
 - **Sweets Catalog** - Defeat **Isaac** as Richer
+- Grants random weapon for current room.
 
 ***
 
 - **Anti Balance** - Defeat **Satan** as Richer
+- Makes all pills as Horse variant.
 
 ***
 
 - **Double Invader** - Defeat **???** as Richer
+- Damage way up, but prevents Devil/Angel room to be opened.
 
 ***
 
 - **Venom Incantation** - Defeat **The Lamb** as Richer
+- Poison/Burn damage has chance to instakill enemies/bosses.
+- Does not work with major bosses.
 
 ***
 
 - **Bunny Parfait** - Defeat **Boss Rush** as Richer
+- Random item effect depending on current room's number.
 
 ***
 
 - **Richer's Uniform** - Defeat **Hush** as Richer
+- Activates different effect depending on room type/status Isaac is in.
 
 ***
 
 - **3D Printer** - Defeat **Mega Satan** as Richer
+- Copies/Gulps current held trinket.
 
 ***
 
 - **Clensing Foam** - Defeat **Ultra Greed** as Richer
+- Removes champion status, poisons nearby enemies.
+  - All enemies are affected in water rooms, but poison damage is reduced.
 
 ***
 
 - **Lil Richer** - Defeat **Ultra Greedier** as Richer
+- Shoots chasing tears
+- Stores extra charge after clearing a room (max 16)
+- Automatically consumes stored ones for uncharged actives
 
 ***
 
 - **Prestige Pass** - Defeat **Delirium** as Richer
+- Spawns Crystal restock in several special rooms.
+  - Crystal restock machines spawned by this item have less rerolls than normal variant.
 
 ***
 
 - **Cunning Paper** - Defeat **Mother** as Richer
+- Activates random card effect.
 
 ***
 
 - **Self Burning** - Defeat **The Beast** as Richer
+- Burns YOU on use, immune to all damage except for projectiles, but drains a half heart per 20 seconds#getting hit by projectile cancels burn effect
+  - #Blood Donation machine (or similar), or Sacrifice rooms works normally"
 
 ***
 
 - **Rabbit Ribbon** - **Earn all 12 completion marks in Hard Mode as Richer**
+- Changes curses into Richer's variant.
 
 ***
 
