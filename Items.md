@@ -392,38 +392,56 @@
 ## Tainted Tsukasa Unlocks
 
 - **Isaac Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- Isaac can only see TboI ~ Rebirth, and modded items.
+- Birthright is exception for this limit.
 
 ***
 
 - **Afterbirth Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- Isaac can only see TboI ~ Afterbirth+, and modded items.
+- Birthright is exception for this limit.
 
 ***
 
 - **Repentance Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- Isaac can only see TboI ~ Repentance items.
 
 ***
 
 - **Soul of Tsukasa** - Defeat **Boss Rush, Hush** as Tainted Tsukasa
+- Hangs a sword above Isaac's head, which doubles all pedestal items
+  - Does not double Shop, Chest, or Devil deal items
+- After taking penalty damage, the sword has a chance to remove half of Isaac's items and turns into random character every frame
 
 ***
 
 - **Easter Egg** - Defeat **Mega Satan** as Tainted Tsukasa
+- Some coins are replaced into purple coins, collecting spawns orbiting familiar that shoots homing tears.
+- Collecting more makes Easter Egg familiar stronger.
 
 ***
 
 - **Return Token** - Defeat **Ultra Greedier** as Tainted Tsukasa
+- Resets the game status with all items intact.
+- Loses all health and pickups, including held trinkets.
+- Game timer also resets.
 
 ***
 
 - **Flash Shift** - Defeat **Delirium** as Tainted Tsukasa
+- Shifts Isaac to 4 directions.
+- After 3 Shifts needs to be recharged.
 
 ***
 
 - **Siren's Badge** - Defeat **Mother** as Tainted Tsukasa
+- Prevents any contact damage.
 
 ***
 
 - **Elixir of Life** - Defeat **The Beast** as Tainted Tsukasa
+- Removes Invincibility frames.
+- Heals health rapidly.
 
 ***
 
