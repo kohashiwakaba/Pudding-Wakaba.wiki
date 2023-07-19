@@ -38,7 +38,7 @@
 
 ***
 
-![colorjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8a3033a5-5c57-45e9-8b2d-49b2d03f4956)**Color Joker** - Card (6 mimic charges) Defeat **Hush** as Wakaba
+![colorjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8a3033a5-5c57-45e9-8b2d-49b2d03f4956)**Color Joker** - Card (6 mimic charges) / Defeat **Hush** as Wakaba
 - Sets Broken Hearts to 6.
 - Spawns 3 collectibles and 8 cards.
 
@@ -59,18 +59,18 @@
 
 ***
 
-![cranecard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c4bc57fa-c49c-4329-8ad9-c33f8c6ba19d)**Crane Card** - Card (8 mimic charges) Defeat **Ultra Greedier** as Wakaba
+![cranecard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c4bc57fa-c49c-4329-8ad9-c33f8c6ba19d)**Crane Card** - Card (5 mimic charges) / Defeat **Ultra Greedier** as Wakaba
 - Spawns Crane Game machine.
 
 ***
 
-![schooluniform](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/29b086b2-8593-4e54-b030-a41bc3f636f5) **Wakaba's Uniform** - Active (3 rooms) Defeat **Delirium** as Wakaba
+![schooluniform](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/29b086b2-8593-4e54-b030-a41bc3f636f5) **Wakaba's Uniform** - Active (3 rooms) / Defeat **Delirium** as Wakaba
 - On use, saves a nearby pickup(card/pill/rune...) into Uniform.
 - Using any pocket item copies the effect from uniform.
 
 ***
 
-![confessionalcard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b7a37b23-3861-448f-9078-133f3d9f1555)**Confessional Card** - Card (8 mimic charges) Defeat **Mother** as Wakaba
+![confessionalcard](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b7a37b23-3861-448f-9078-133f3d9f1555)**Confessional Card** - Card (4 mimic charges) / Defeat **Mother** as Wakaba
 - Spawns Confessional booth.
 
 ***
@@ -97,14 +97,14 @@
 
 ***
 
-![soulofwakaba](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a4cc29a4-7f8a-41a4-8285-a5a58ce665e9)**Soul of Wakaba** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+![soulofwakaba](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a4cc29a4-7f8a-41a4-8285-a5a58ce665e9)**Soul of Wakaba** - Rune (8 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Wakaba
 - Generates Angel room in current floor.
 - Shows location of generated Angel room on the map.
 - If Angel room can't be generated, spawn an Angel room item.
 
 ***
 
-![soulofwakaba2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/19c32f94-2f6c-40b0-bdb9-7a75fa305cb1)**Soul of Wakaba?** - Defeat **Boss Rush, Hush** as Tainted Wakaba
+![soulofwakaba2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/19c32f94-2f6c-40b0-bdb9-7a75fa305cb1)**Soul of Wakaba?** - Rune (8 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Wakaba
 - Generates Devil room in current floor.
 - Shows location of generated Devil room on the map.
 - If Devil room can't be generated, spawn a Devil room item.
@@ -118,7 +118,7 @@
 
 ***
 
-![blackjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/03263f21-92fc-4a3d-b063-15b4eaedb7f1)**Black Joker** - Defeat **Ultra Greedier** as Tainted Wakaba
+![blackjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/03263f21-92fc-4a3d-b063-15b4eaedb7f1)**Black Joker** - Card (2 mimic charges) / Defeat **Ultra Greedier** as Tainted Wakaba
 - While held, prevents Angel room to be spawned.
   - This includes Eucharist, Sacrifice rooms, etc.
 - On use, teleports to Devil room.
@@ -135,7 +135,7 @@
 
 ***
 
-![bitcoin2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b14922aa-1caa-4f39-8a9d-d85cd388e642)**Bitcoin II** - Defeat **Mother** as Tainted Wakaba
+![bitcoin2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b14922aa-1caa-4f39-8a9d-d85cd388e642)**Bitcoin II** - Trinket / Defeat **Mother** as Tainted Wakaba
 - All stats are shuffled on room enter.
 - All consumables are shuffled.
 
@@ -162,71 +162,71 @@
 
 ***
 
-- **Book of Focus** - Defeat **Satan** as Shiori
+- **Book of Focus** - Active (6 rooms) / Defeat **Satan** as Shiori
 - On use, weakens all enemies in the room.
 - While active, Isaac grants homing + spectral tears and Damage, Tears up while standing, but also takes at least 2 hearts of damage.
 
 ***
 
-- **Shiori's Bottle of Runes** - Defeat **???** as Shiori
+- **Shiori's Bottle of Runes** - Active (6 rooms) / Defeat **???** as Shiori
 - On use, gives Isaac random rune.
 
 ***
 
-- **Grimreaper Defender** - Defeat **The Lamb** as Shiori
+- **Grimreaper Defender** - Active (6 rooms) / Defeat **The Lamb** as Shiori
 - On use, prevents lethal damage without extra lives and reduces damage taken.
 
 ***
 
-- **Unknown Bookmark** - Defeat **Boss Rush** as Shiori
+- **Unknown Bookmark** - Card (1 mimic charge) / Defeat **Boss Rush** as Shiori
 - Activates random book effect.
 - Effects are chosen between 5 books.
   - These books are predefined per game.
 
 ***
 
-- **Book of Trauma** - Defeat **Hush** as Shiori
+- **Book of Trauma** - Active (2 rooms) / Defeat **Hush** as Shiori
 - Explodes Tears into explosive + 4-way brimstone lasers. (up to 10 tears)
 - Isaac is immune to this explosion.
 
 ***
 
-- **Book of the Fallen** - Defeat **Mega Satan** as Shiori
+- **Book of the Fallen** - Active (10 seconds) / Defeat **Mega Satan** as Shiori
 - On use, Spawns 3 Purtatory ghosts.
 - On death while held, Revives as blindfold. Isaac gets massive damage up, but can no longer change active items.
   - On use after revival, spawns 10 Hungry Soul ghosts.
 
 ***
 
-- **Magnet Heaven** - Defeat **Ultra Greed** as Shiori
+- **Magnet Heaven** - Trinket / Defeat **Ultra Greed** as Shiori
 - Pulls most pickups instantly.
 
 ***
 
-- **Ribbon of Determination** - Defeat **Ultra Greedier** as Shiori
+- **Ribbon of Determination** - Trinket / Defeat **Ultra Greedier** as Shiori
 - Prevents lethal damage, but every damage has a chance to force drop the trinket.
 
 ***
 
-- **Book of Silence** - Defeat **Delirium** as Shiori
+- **Book of Silence** - Active (8 seconds) / Defeat **Delirium** as Shiori
 - Erases all projectiles.
 
 ***
 
-- **Vintage Threat** - Defeat **Mother** as Shiori
+- **Vintage Threat** - Passive / Defeat **Mother** as Shiori
 - On death, revives as Tainted Shiori.
 - After revival, grants 4 Damocles swords.
   - After taking penalty Damage, The sword falls immediately, kills her instantly, ends the game REGARDLESS OF EXTRA LIVES OR REMANING PLAYERS!
 
 ***
 
-- **Book of the God** - Defeat **The Beast** as Shiori
+- **Book of the God** - Passive / Defeat **The Beast** as Shiori
 - On death, revives as an angel.
 - After revival, grants an aura tears(no homing), but every damage adds a Broken Heart.
 
 ***
 
-- **Book of Shiori** - **Earn all 12 completion marks in Hard Mode as Shiori**
+- **Book of Shiori** - Passive / **Earn all 12 completion marks in Hard Mode as Shiori**
 - Buffs some book items.
 - Spawns a random book item on starting room.
 
@@ -234,13 +234,13 @@
 
 ## Tainted Shiori Unlocks
 
-- **Bookmark Bag** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
+- **Bookmark Bag** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
 - Every room has a chance to get on-time book item.
 - The book item disappears on room change.
 
 ***
 
-- **Soul of Shiori** - Defeat **Boss Rush, Hush** as Tainted Shiori
+- **Soul of Shiori** - Rune (6 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Shiori
 - Heals 2 red hearts, and gains random secondary Book of Shiori effect.
 
 ***
@@ -251,23 +251,23 @@
 
 ***
 
-- **Queen of Spades** - Defeat **Ultra Greedier** as Tainted Shiori
+- **Queen of Spades** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Shiori
 - Spawns 3~26 keys.
 
 ***
 
-- **Book of Conquest** - Defeat **Delirium** as Tainted Shiori
+- **Book of Conquest** - Active (12 rooms) / Defeat **Delirium** as Tainted Shiori
 - Conquers all non-boss enemies in current room.
   - Also conquers boss with Car Battery.
 
 ***
 
-- **Ring of Jupiter** - Defeat **Mother** as Tainted Shiori
+- **Ring of Jupiter** - Trinket / Defeat **Mother** as Tainted Shiori
 - All stats up for all players.
 
 ***
 
-- **Minerva's Aura** - Defeat **The Beast** as Tainted Shiori
+- **Minerva's Aura** - Passive / Defeat **The Beast** as Tainted Shiori
 - Grants Homing and tears, damage up for Isaac and nearby players.
 - Heals nearby friendly enemies and familiars.
 
@@ -275,25 +275,25 @@
 
 ## Tsukasa Unlocks
 
-- **Murasame** - Defeat Mom's Heart in Hard Mode as Tsukasa
+- **Murasame** - Active (12 rooms) / Defeat Mom's Heart in Hard Mode as Tsukasa
 - Guarantees Devil/Angel room to be spawned.
 - Allows Angel rooms even after devil deals.
 
 ***
 
-- **Nasa Lover** - Defeat **Isaac** as Tsukasa
+- **Nasa Lover** - Passive / Defeat **Isaac** as Tsukasa
 - Shoots electric tears.
 - Allows other familiars to shoot electric tears.
 
 ***
 
-- **Beetlejuice** - Defeat **Satan** as Tsukasa
+- **Beetlejuice** - Active (6 rooms) / Defeat **Satan** as Tsukasa
 - Reveals all pills.
 - On use, changes some pill effects.
 
 ***
 
-- **Red Corruption** - Defeat **???** as Tsukasa
+- **Red Corruption** - Passive / Defeat **???** as Tsukasa
 - Removes Curse of the Lost and reveals special room locations on the map.
 - On new floor, extra room are created nearby special rooms.
 - All special rooms are considered as red rooms.
@@ -301,14 +301,14 @@
 
 ***
 
-- **Power Bomb** - Defeat **The Lamb** as Tsukasa
+- **Power Bomb** - Active (4 rooms) / Defeat **The Lamb** as Tsukasa
 - Damages all enemies in the room.
 - Breaks all doors and objects.
 - Pulls pickups towards explosion point.
 
 ***
 
-- **Concentration** - Defeat **Boss Rush** as Tsukasa
+- **Concentration** - Passive / Defeat **Boss Rush** as Tsukasa
 - Prevents batteries to be picked up.
 - Hold Ctrl key to enter concentration mode.
   - While in concentration, Isaac cannot move and takes double amount of damage.
@@ -317,43 +317,43 @@
 
 ***
 
-- **Range System OS** - Defeat **Hush** as Tsukasa
+- **Range System OS** - Trinket / Defeat **Hush** as Tsukasa
 - Massive range down, damage up.
 
 ***
 
-- **Plasma Beam** - Defeat **Mega Satan** as Tsukasa
+- **Plasma Beam** - Passive / Defeat **Mega Satan** as Tsukasa
 - All Isaac's attacks deal 1.25x laser damage.
 - Prior laser damage ignores enemies' armor.
 
 ***
 
-- **Arcane Crystal** - Defeat **Ultra Greed** as Tsukasa
+- **Arcane Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Homing tears, and damage up.
 - 70% chance to deal extra damage.
 
 ***
 
-- **Advanced Crystal** - Defeat **Ultra Greed** as Tsukasa
+- **Advanced Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Piercing tears, and damage up.
 - 25% chance to ignore enemy's armor.
 
 ***
 
-- **Mystic Crystal** - Defeat **Ultra Greed** as Tsukasa
+- **Mystic Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Glowing tears, and damage up.
 - Getting soul hearts beyond limit activates Holy Card effect (Max 5)
 
 ***
 
-- **Question Block** - Defeat **Ultra Greedier** as Tsukasa
+- **Question Block** - Active (6 rooms) / Defeat **Ultra Greedier** as Tsukasa
 - While held, Isaac's damage system changes into Super Mario's one.
   - Lost Form > Normal Form > Magic Mushroom.
 - Using the item has a chance to spawn item.
 
 ***
 
-- **New Year Eve's Bomb** - Defeat **Delirium** as Tsukasa
+- **New Year Eve's Bomb** - Passive / Defeat **Delirium** as Tsukasa
 - All explosions ignore enemies' armor.
 - Explosions already ignored armor deal 2x damage.
 - Using Hold as Tainted ??? consumes 3 Poops and holds a bomb.
@@ -361,7 +361,7 @@
 
 ***
 
-- **Phantom Cloak** - Defeat **Mother** as Tsukasa
+- **Phantom Cloak** - Active (special) / Defeat **Mother** as Tsukasa
 - Makes Isaac invisible for short time.
   - All enemies targeting Isaac will be confused while Isaac is invisible.
   - Still can take damage even while in invisible.
@@ -371,13 +371,13 @@
 
 ***
 
-- **Magma Blade** - Defeat **The Beast** as Tsukasa
+- **Magma Blade** - Passive / Defeat **The Beast** as Tsukasa
 - Slashes fire blade on tear attack.
 - +100% Damage multiplier for non-tear attacks
 
 ***
 
-- **Lunar Stone** - **Earn all 12 completion marks in Hard Mode as Tsukasa**
+- **Lunar Stone** - Passive / **Earn all 12 completion marks in Hard Mode as Tsukasa**
 - Reduces heart container limit to 8.
 - Grants additional Lunar gauge that gives Damage, Tears up that scales with it.
 - If damage is taken, Lunar Stone deactivates and lunar gauge starts deplete.
@@ -391,24 +391,24 @@
 
 ## Tainted Tsukasa Unlocks
 
-- **Isaac Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- **Isaac Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Rebirth, and modded items.
 - Birthright is exception for this limit.
 
 ***
 
-- **Afterbirth Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- **Afterbirth Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Afterbirth+, and modded items.
 - Birthright is exception for this limit.
 
 ***
 
-- **Repentance Cartridge** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+- **Repentance Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Repentance items.
 
 ***
 
-- **Soul of Tsukasa** - Defeat **Boss Rush, Hush** as Tainted Tsukasa
+- **Soul of Tsukasa** - Rune (12 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Tsukasa
 - Hangs a sword above Isaac's head, which doubles all pedestal items
   - Does not double Shop, Chest, or Devil deal items
 - After taking penalty damage, the sword has a chance to remove half of Isaac's items and turns into random character every frame
@@ -421,25 +421,25 @@
 
 ***
 
-- **Return Token** - Defeat **Ultra Greedier** as Tainted Tsukasa
+- **Return Token** - Object / Defeat **Ultra Greedier** as Tainted Tsukasa
 - Resets the game status with all items intact.
 - Loses all health and pickups, including held trinkets.
 - Game timer also resets.
 
 ***
 
-- **Flash Shift** - Defeat **Delirium** as Tainted Tsukasa
+- **Flash Shift** - Active (special) / Defeat **Delirium** as Tainted Tsukasa
 - Shifts Isaac to 4 directions.
 - After 3 Shifts needs to be recharged.
 
 ***
 
-- **Siren's Badge** - Defeat **Mother** as Tainted Tsukasa
+- **Siren's Badge** - Trinket / Defeat **Mother** as Tainted Tsukasa
 - Prevents any contact damage.
 
 ***
 
-- **Elixir of Life** - Defeat **The Beast** as Tainted Tsukasa
+- **Elixir of Life** - Passive / Defeat **The Beast** as Tainted Tsukasa
 - Removes Invincibility frames.
 - Heals health rapidly.
 
@@ -447,68 +447,68 @@
 
 ## Richer Unlocks
 
-- **Firefly Lighter** - Defeat Mom's Heart in Hard Mode as Richer
+- **Firefly Lighter** - Passive / Defeat Mom's Heart in Hard Mode as Richer
 - Range, luck up
 - Curse of Darkness immunity
 
 ***
 
-- **Sweets Catalog** - Defeat **Isaac** as Richer
+- **Sweets Catalog** - Active (4 rooms) / Defeat **Isaac** as Richer
 - Grants random weapon for current room.
 
 ***
 
-- **Anti Balance** - Defeat **Satan** as Richer
+- **Anti Balance** - Passive / Defeat **Satan** as Richer
 - Makes all pills as Horse variant.
 
 ***
 
-- **Double Invader** - Defeat **???** as Richer
+- **Double Invader** - Passive / Defeat **???** as Richer
 - Damage way up, but prevents Devil/Angel room to be opened.
 
 ***
 
-- **Venom Incantation** - Defeat **The Lamb** as Richer
+- **Venom Incantation** - Passive / Defeat **The Lamb** as Richer
 - Poison/Burn damage has chance to instakill enemies/bosses.
 - Does not work with major bosses.
 
 ***
 
-- **Bunny Parfait** - Defeat **Boss Rush** as Richer
+- **Bunny Parfait** - Passive / Defeat **Boss Rush** as Richer
 - Random item effect depending on current room's number.
 
 ***
 
-- **Richer's Uniform** - Defeat **Hush** as Richer
+- **Richer's Uniform** - Active (4 rooms) / Defeat **Hush** as Richer
 - Activates different effect depending on room type/status Isaac is in.
 
 ***
 
-- **3D Printer** - Defeat **Mega Satan** as Richer
+- **3D Printer** - Active (12 rooms) / Defeat **Mega Satan** as Richer
 - Copies/Gulps current held trinket.
 
 ***
 
-- **Clensing Foam** - Defeat **Ultra Greed** as Richer
+- **Clensing Foam** - Passive / Defeat **Ultra Greed** as Richer
 - Removes champion status, poisons nearby enemies.
   - All enemies are affected in water rooms, but poison damage is reduced.
 
 ***
 
-- **Lil Richer** - Defeat **Ultra Greedier** as Richer
+- **Lil Richer** - Familiar / Defeat **Ultra Greedier** as Richer
 - Shoots chasing tears
 - Stores extra charge after clearing a room (max 16)
 - Automatically consumes stored ones for uncharged actives
 
 ***
 
-- **Prestige Pass** - Defeat **Delirium** as Richer
+- **Prestige Pass** - Passive / Defeat **Delirium** as Richer
 - Spawns Crystal restock in several special rooms.
   - Crystal restock machines spawned by this item have less rerolls than normal variant.
 
 ***
 
-- **Cunning Paper** - Defeat **Mother** as Richer
+- **Cunning Paper** - Active (2 rooms) / Defeat **Mother** as Richer
 - Activates random card effect.
 
 ***
@@ -519,18 +519,18 @@
 
 ***
 
-- **Rabbit Ribbon** - **Earn all 12 completion marks in Hard Mode as Richer**
+- **Rabbit Ribbon** - Passive / **Earn all 12 completion marks in Hard Mode as Richer**
 - Changes curses into Richer's variant.
 
 ***
 
 ## Tainted Richer Unlocks
 
-- **Star Reversal** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
+- **Star Reversal** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
 
 ***
 
-- **Soul of Richer** - Defeat **Boss Rush, Hush** as Tainted Richer
+- **Soul of Richer** - Rune (? mimic charges) / Defeat **Boss Rush, Hush** as Tainted Richer
 
 ***
 
@@ -538,29 +538,29 @@
 
 ***
 
-- **Trial Stew** - Defeat **Ultra Greedier** as Tainted Richer
+- **Trial Stew** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Richer
 
 ***
 
-- **Water-Flame** - Defeat **Delirium** as Tainted Richer
+- **Water-Flame** - Active (6 rooms) / Defeat **Delirium** as Tainted Richer
 
 ***
 
-- **(Placeholder)** - Defeat **Mother** as Tainted Richer
+- **(Placeholder)** - Trinket / Defeat **Mother** as Tainted Richer
 
 ***
 
-- **The Winter Albireo** - Defeat **The Beast** as Tainted Richer
+- **The Winter Albireo** - Passive / Defeat **The Beast** as Tainted Richer
 
 ***
 
 ## Challenge Unlocks
 
-- **Eye of Clock** - Complete **[w01] Electric Disorder**
+- **Eye of Clock** - Passive / Complete **[w01] Electric Disorder**
 
 ***
 
-- **Plumy** - Complete **[w02] Berry Best Friend**
+- **Plumy** - Familiar / Complete **[w02] Berry Best Friend**
 
 ***
 
@@ -568,11 +568,11 @@
 
 ***
 
-- **Neko Figure** - Complete **[w05] Black Neko Dreams**
+- **Neko Figure** - Passive / Complete **[w05] Black Neko Dreams**
 
 ***
 
-- **Micro Doppelganger** - Complete **[w06] Doppelganger**
+- **Micro Doppelganger** - Active (6 rooms) / Complete **[w06] Doppelganger**
 
 ***
 
@@ -584,19 +584,19 @@
 
 ***
 
-- **Executioner** - Complete **[w10] Rush Rush Hush**
+- **Executioner** - Passive / Complete **[w10] Rush Rush Hush**
 
 ***
 
-- **Apollyon Crisis** - Complete **[w11] Apollyon Crisis**
+- **Apollyon Crisis** - Active (6 rooms) / Complete **[w11] Apollyon Crisis**
 
 ***
 
-- **Isekai Definition** - Complete **[w12] Delivery System**
+- **Isekai Definition** - Active (6 rooms) / Complete **[w12] Delivery System**
 
 ***
 
-- **Balance ecnalaB** - Complete **[w13] Calculation**
+- **Balance ecnalaB** - Active (instant) / Complete **[w13] Calculation**
 
 ***
 
@@ -604,14 +604,14 @@
 
 ***
 
-- **Richer's Flipper** - Complete **[w15] Even or Odd**
+- **Richer's Flipper** - Active (3 rooms) / Complete **[w15] Even or Odd**
 
 ***
 
-- **Eden's Sticky Note** - Complete **[w98] Hyper Random**
+- **Eden's Sticky Note** - Active (one time use) / Complete **[w98] Hyper Random**
 
 ***
 
-- **Wakaba's Double Dreams** - Complete **[w99] True Purist Girl**
+- **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
 
 ***
