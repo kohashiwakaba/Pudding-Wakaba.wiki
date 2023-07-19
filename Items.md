@@ -92,7 +92,7 @@
 
 ## Tainted Wakaba Unlocks
 
-![bookofforgotten](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7e6e2d27-7599-4f38-bf10-9bbedbd3c855)**Book of Forgotten** - Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
+![bookofforgotten](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7e6e2d27-7599-4f38-bf10-9bbedbd3c855)**Book of Forgotten** - Active (6 rooms) / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Wakaba
 - Heals 1 red heart, 1 bone heart for all players
 
 ***
@@ -127,7 +127,7 @@
 
 ***
 
-![eatheart](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/064e5f0c-ce38-48db-972c-40d8e61fdc03)**Eat Heart** - Defeat **Delirium** as Tainted Wakaba
+![eatheart](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/064e5f0c-ce38-48db-972c-40d8e61fdc03)**Eat Heart** - Active (special) / Defeat **Delirium** as Tainted Wakaba
 - Only can be charged by damaging enemies.
 - On use, Spawn Q3~Q4 item.
   - Q4 chance is increased for extra charges. 2 full charges will guarantee Q4 item.
@@ -141,7 +141,7 @@
 
 ***
 
-![wakabanemesis](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2a1d792b-6c9c-4212-b437-031fd332d3fc)**Wakaba's Nemesis** - Defeat **The Beast** as Tainted Wakaba
+![wakabanemesis](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2a1d792b-6c9c-4212-b437-031fd332d3fc)**Wakaba's Nemesis** - Passive / Defeat **The Beast** as Tainted Wakaba
 - Prevents Q4 items to be spawned.
 - Q3 items have 50% chance to be rerolled.
 - Prevents Angel room to be spawned.
@@ -155,7 +155,7 @@
 
 ## Shiori Unlocks
 
-- **Hard Book** - Defeat Mom's Heart in Hard Mode as Shiori
+- **Hard Book** - Trinket / Defeat Mom's Heart in Hard Mode as Shiori
 - Taking damage has a chance to spawn a book item.
   - The Trinket is removed after spawning.
   - Sacrifice room spikes have 100% chance to spawn.
