@@ -1,58 +1,58 @@
 ## Default Items
 
-- **Mysterious Game CD - Passive / Unlocked by default
+- **Mysterious Game CD** - Passive / Unlocked by default
 
 ***
 
-- **D6 Plus - Active (4 rooms) / Unlocked by default
+- **D6 Plus** - Active (4 rooms) / Unlocked by default
 
 ***
 
-- **D6 Chaos - Active (1 room) / Unlocked by default
+- **D6 Chaos** - Active (1 room) / Unlocked by default
 
 ***
 
-- **Lil Moe - Familiar / Unlocked by default
+- **Lil Moe** - Familiar / Unlocked by default
 
 ***
 
-- **Lil Shiva - Familiar / Unlocked by default
+- **Lil Shiva** - Familiar / Unlocked by default
 
 ***
 
-- **Maijima Mythology - Active (5 seconds) / Unlocked by default
+- **Maijima Mythology** - Active (5 seconds) / Unlocked by default
 
 ***
 
-- **Deja Vu - Passive / Unlocked by default
+- **Deja Vu** - Passive / Unlocked by default
 
 ***
 
-- **Moe's Muffin - Passive / Unlocked by default
+- **Moe's Muffin** - Passive / Unlocked by default
 
 ***
 
-- **Syrup - Active (special) / Unlocked by default
+- **Syrup** - Active (special) / Unlocked by default
 
 ***
 
-- **Curse of The Tower 2 - Passive / Unlocked by default
+- **Curse of The Tower 2** - Passive / Unlocked by default
 
 ***
 
-- **See Des Bischofs - Passive / Unlocked by default
+- **See Des Bischofs** - Passive / Unlocked by default
 
 ***
 
-- **Jar of Clover - Passive / Unlocked by default
+- **Jar of Clover** - Passive / Unlocked by default
 
 ***
 
-- **Crisis Boost - Passive / Unlocked by default
+- **Crisis Boost** - Passive / Unlocked by default
 
 ***
 
-- **Onsen Towel - Passive / Unlocked by default
+- **Onsen Towel** - Passive / Unlocked by default
 
 ***
 
