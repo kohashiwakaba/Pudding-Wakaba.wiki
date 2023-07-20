@@ -1,5 +1,61 @@
 ## Default Items
 
+- **Mysterious Game CD - Passive / Unlocked by default
+
+***
+
+- **D6 Plus - Active (4 rooms) / Unlocked by default
+
+***
+
+- **D6 Chaos - Active (1 room) / Unlocked by default
+
+***
+
+- **Lil Moe - Familiar / Unlocked by default
+
+***
+
+- **Lil Shiva - Familiar / Unlocked by default
+
+***
+
+- **Maijima Mythology - Active (5 seconds) / Unlocked by default
+
+***
+
+- **Deja Vu - Passive / Unlocked by default
+
+***
+
+- **Moe's Muffin - Passive / Unlocked by default
+
+***
+
+- **Syrup - Active (special) / Unlocked by default
+
+***
+
+- **Curse of The Tower 2 - Passive / Unlocked by default
+
+***
+
+- **See Des Bischofs - Passive / Unlocked by default
+
+***
+
+- **Jar of Clover - Passive / Unlocked by default
+
+***
+
+- **Crisis Boost - Passive / Unlocked by default
+
+***
+
+- **Onsen Towel - Passive / Unlocked by default
+
+***
+
 ## Wakaba Unlocks
 
 ![clover](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e47f62e9-d27c-46ae-a771-01b5396e1218) **Clover** - Trinket / Defeat Mom's Heart in Hard Mode as Wakaba
@@ -564,7 +620,7 @@
 
 ***
 
-- **Delimiter** - Complete **[w04] Mine Stuff**
+- **Delimiter** - Trinket / Complete **[w04] Mine Stuff**
 
 ***
 
@@ -576,11 +632,11 @@
 
 ***
 
-- **Dimension Cutter** - Complete **[w07] Delirium**
+- **Dimension Cutter** - Trinket / Complete **[w07] Delirium**
 
 ***
 
-- **Lil Wakaba** - Complete **[w08] Sisters from Beyond**
+- **Lil Wakaba** - Familiar / Complete **[w08] Sisters from Beyond**
 
 ***
 
@@ -600,7 +656,7 @@
 
 ***
 
-- **Lil Mao** - Complete **[w14] Hold Me**
+- **Lil Mao** - Familiar / Complete **[w14] Hold Me**
 
 ***
 
@@ -608,10 +664,24 @@
 
 ***
 
-- **Eden's Sticky Note** - Active (one time use) / Complete **[w98] Hyper Random**
+- **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
 
 ***
 
-- **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
+## Misc items
+
+- **Bring me there** - Trinket / Unlocked by default
+
+***
+
+- **Clover Shard** - Passive / Only available in **[w14] Hold Me!**
+
+***
+
+- **Wakaba's Curfew** - Active (30 seconds) / Only available in **[w98] Hyper Random**
+
+***
+
+- **Eden's Sticky Note** - Active (one time use) / Complete **[w98] Hyper Random**
 
 ***
