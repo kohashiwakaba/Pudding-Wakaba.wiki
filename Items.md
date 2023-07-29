@@ -235,78 +235,78 @@
 
 ## Shiori Unlocks
 
-- **Hard Book** - Trinket / Defeat Mom's Heart in Hard Mode as Shiori
+![hardbook](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/884aba4d-8dc9-48ae-8df4-c4b816c0c38b) **Hard Book** - Trinket / Defeat Mom's Heart in Hard Mode as Shiori
 - Taking damage has a chance to spawn a book item.
   - The Trinket is removed after spawning.
   - Sacrifice room spikes have 100% chance to spawn.
 
 ***
 
-- **Book of Focus** - Active (6 rooms) / Defeat **Satan** as Shiori
+![bookoffocus](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/539b596e-a1c9-44cf-87d4-94932654deac) **Book of Focus** - Active (6 rooms) / Defeat **Satan** as Shiori
 - On use, weakens all enemies in the room.
 - While active, Isaac grants homing + spectral tears and Damage, Tears up while standing, but also takes at least 2 hearts of damage.
 
 ***
 
-- **Shiori's Bottle of Runes** - Active (6 rooms) / Defeat **???** as Shiori
+![deckofrunes](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/26182795-bd29-4ca4-bbd4-e97c2531fb9e) **Shiori's Bottle of Runes** - Active (6 rooms) / Defeat **???** as Shiori
 - On use, gives Isaac random rune.
 
 ***
 
-- **Grimreaper Defender** - Active (6 rooms) / Defeat **The Lamb** as Shiori
+![grimreaperdefender](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8b9d7ea7-65ff-4c0e-931a-c1d90d3fa192) **Grimreaper Defender** - Active (6 rooms) / Defeat **The Lamb** as Shiori
 - On use, prevents lethal damage without extra lives and reduces damage taken.
 
 ***
 
-- **Unknown Bookmark** - Card (1 mimic charge) / Defeat **Boss Rush** as Shiori
+![unknownbookmark](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a5126fcb-20b5-4e49-8934-c73913804f33) **Unknown Bookmark** - Card (1 mimic charge) / Defeat **Boss Rush** as Shiori
 - Activates random book effect.
 - Effects are chosen between 5 books.
   - These books are predefined per game.
 
 ***
 
-- **Book of Trauma** - Active (2 rooms) / Defeat **Hush** as Shiori
+![bookoftrauma](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/23340e43-0956-4c64-9cb5-d6f3be82e1e8) **Book of Trauma** - Active (2 rooms) / Defeat **Hush** as Shiori
 - Explodes Tears into explosive + 4-way brimstone lasers. (up to 10 tears)
 - Isaac is immune to this explosion.
 
 ***
 
-- **Book of the Fallen** - Active (10 seconds) / Defeat **Mega Satan** as Shiori
+![bookofthefallen](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/fef37870-2c8a-4687-a4c5-d91fb47dc4b4) **Book of the Fallen** - Active (10 seconds) / Defeat **Mega Satan** as Shiori
 - On use, Spawns 3 Purtatory ghosts.
 - On death while held, Revives as blindfold. Isaac gets massive damage up, but can no longer change active items.
   - On use after revival, spawns 10 Hungry Soul ghosts.
 
 ***
 
-- **Magnet Heaven** - Trinket / Defeat **Ultra Greed** as Shiori
+![magnetheaven](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b144fbf5-8536-48d7-a251-51b05fb41e58) **Magnet Heaven** - Trinket / Defeat **Ultra Greed** as Shiori
 - Pulls most pickups instantly.
 
 ***
 
-- **Ribbon of Determination** - Trinket / Defeat **Ultra Greedier** as Shiori
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c45c3d86-e3b7-4581-ae98-a0114dee796f) **Ribbon of Determination** - Trinket / Defeat **Ultra Greedier** as Shiori
 - Prevents lethal damage, but every damage has a chance to force drop the trinket.
 
 ***
 
-- **Book of Silence** - Active (8 seconds) / Defeat **Delirium** as Shiori
+![bookofsilence](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/bb3fdef1-208f-40af-97f7-801cf33d34d5) **Book of Silence** - Active (8 seconds) / Defeat **Delirium** as Shiori
 - Erases all projectiles.
 
 ***
 
-- **Vintage Threat** - Passive / Defeat **Mother** as Shiori
+![vintagethreat](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/f57ceaf2-4b99-44b0-b74d-be652d6f2673) **Vintage Threat** - Passive / Defeat **Mother** as Shiori
 - On death, revives as Tainted Shiori.
 - After revival, grants 4 Damocles swords.
   - After taking penalty Damage, The sword falls immediately, kills her instantly, ends the game REGARDLESS OF EXTRA LIVES OR REMANING PLAYERS!
 
 ***
 
-- **Book of the God** - Passive / Defeat **The Beast** as Shiori
+![bookofthegod](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6765d656-904f-47a5-9300-5c43e50139d9) **Book of the God** - Passive / Defeat **The Beast** as Shiori
 - On death, revives as an angel.
 - After revival, grants an aura tears(no homing), but every damage adds a Broken Heart.
 
 ***
 
-- **Book of Shiori** - Passive / **Earn all 12 completion marks in Hard Mode as Shiori**
+![bookofshiori](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e8cdce71-12b2-46a8-9da0-da8d52fb2104) **Book of Shiori** - Passive / **Earn all 12 completion marks in Hard Mode as Shiori**
 - Buffs some book items.
 - Spawns a random book item on starting room.
 
@@ -314,13 +314,13 @@
 
 ## Tainted Shiori Unlocks
 
-- **Bookmark Bag** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e6bf2d14-3767-4ad1-8077-1b5555d4c290) **Bookmark Bag** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Shiori
 - Every room has a chance to get on-time book item.
 - The book item disappears on room change.
 
 ***
 
-- **Soul of Shiori** - Rune (6 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Shiori
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e7f0c295-2d82-4d98-9703-95c832fc447d) **Soul of Shiori** - Rune (6 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Shiori
 - Heals 2 red hearts, and gains random secondary Book of Shiori effect.
 
 ***
@@ -331,23 +331,23 @@
 
 ***
 
-- **Queen of Spades** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Shiori
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7190c57b-915f-4780-a39d-7312e36214fe) **Queen of Spades** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Shiori
 - Spawns 3~26 keys.
 
 ***
 
-- **Book of Conquest** - Active (12 rooms) / Defeat **Delirium** as Tainted Shiori
+![bookofconquest](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b054fe47-4e08-4b03-841d-fe416c60a00f) **Book of Conquest** - Active (12 rooms) / Defeat **Delirium** as Tainted Shiori
 - Conquers all non-boss enemies in current room.
   - Also conquers boss with Car Battery.
 
 ***
 
-- **Ring of Jupiter** - Trinket / Defeat **Mother** as Tainted Shiori
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/4e6bd913-cfef-4f6d-b69b-71345814de5c) **Ring of Jupiter** - Trinket / Defeat **Mother** as Tainted Shiori
 - All stats up for all players.
 
 ***
 
-- **Minerva's Aura** - Passive / Defeat **The Beast** as Tainted Shiori
+![minervaaura](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/dd3bc201-12c3-41a8-b68e-1cd3439c9480) **Minerva's Aura** - Passive / Defeat **The Beast** as Tainted Shiori
 - Grants Homing and tears, damage up for Isaac and nearby players.
 - Heals nearby friendly enemies and familiars.
 
