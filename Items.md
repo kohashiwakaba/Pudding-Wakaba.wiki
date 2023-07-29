@@ -1,58 +1,82 @@
 ## Default Items
 
 - **Mysterious Game CD** - Passive / Unlocked by default
+- All stats up, but room has slightly different color.
 
 ***
 
 - **D6 Plus** - Active (4 rooms) / Unlocked by default
+- Invokes Soul of Isaac effect, making all pedestals in the room having 2 choices each.
 
 ***
 
 - **D6 Chaos** - Active (1 room) / Unlocked by default
+- Invokes Soul of Isaac effect x9, making all pedestals in the room having 10 choices each, with extreme fast reroll speed.
 
 ***
 
 - **Lil Moe** - Familiar / Unlocked by default
+- Shoots random effect tears that orbit with herself.
 
 ***
 
 - **Lil Shiva** - Familiar / Unlocked by default
+- Shoots 5 lachryphagy tears that can be combined very fast.
 
 ***
 
 - **Maijima Mythology** - Active (5 seconds) / Unlocked by default
+- Activates random book effect.
+- Effects are chosen between 5 books.
+  - These books are predefined per game.
 
 ***
 
 - **Deja Vu** - Passive / Unlocked by default
+- 25% chance to reroll pedestals into items that Isaac already has.
 
 ***
 
 - **Moe's Muffin** - Passive / Unlocked by default
+- HP, Damage, Range up
 
 ***
 
 - **Syrup** - Active (special) / Unlocked by default
+- Flight, Damage, Range up, but Speed down while held.
+- Does not have on use effects, making the item occupy active slot.
 
 ***
 
 - **Curse of The Tower 2** - Passive / Unlocked by default
+- All Troll bombs become Golden Troll Bombs.
+- Isaac always have Golden Bombs.
+- Taking damage spawns Golden Troll bomb.
+  - Sacrifice spikes, donation machines, etc doesn't spawn Golden Troll bombs. Other non-penalty damage _**STILL spawns**_ one.
 
 ***
 
 - **See Des Bischofs** - Passive / Unlocked by default
+- Spawns Book of Virtues Wisp every 4 rooms.
+- Respawns as Tainted Tsukasa on death (does not need to be unlocked)
 
 ***
 
 - **Jar of Clover** - Passive / Unlocked by default
+- +1 luck every 2 ingame timer.
+- Respawns as Wakaba on death.
 
 ***
 
 - **Crisis Boost** - Passive / Unlocked by default
+- +1 fire rate.
+- Less health, more damage.
 
 ***
 
 - **Onsen Towel** - Passive / Unlocked by default
+- +1 Soul Heart
+- Per 60 game timer secs, 45% chance to heal half of soul heart.
 
 ***
 
