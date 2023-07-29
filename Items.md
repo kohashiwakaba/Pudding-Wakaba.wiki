@@ -355,25 +355,25 @@
 
 ## Tsukasa Unlocks
 
-- **Murasame** - Active (12 rooms) / Defeat Mom's Heart in Hard Mode as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/74ad9244-b05b-4aec-923a-bbc4b4741141) **Murasame** - Active (12 rooms) / Defeat Mom's Heart in Hard Mode as Tsukasa
 - Guarantees Devil/Angel room to be spawned.
 - Allows Angel rooms even after devil deals.
 
 ***
 
-- **Nasa Lover** - Passive / Defeat **Isaac** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7d723679-29f3-4774-8479-da20471e2bfa) **Nasa Lover** - Passive / Defeat **Isaac** as Tsukasa
 - Shoots electric tears.
 - Allows other familiars to shoot electric tears.
 
 ***
 
-- **Beetlejuice** - Active (6 rooms) / Defeat **Satan** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/eaea2ec9-509f-493e-8904-0a5bf7950b35) **Beetlejuice** - Active (6 rooms) / Defeat **Satan** as Tsukasa
 - Reveals all pills.
 - On use, changes some pill effects.
 
 ***
 
-- **Red Corruption** - Passive / Defeat **???** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/da0415a0-e56d-4086-8519-b5c4f687ad15) **Red Corruption** - Passive / Defeat **???** as Tsukasa
 - Removes Curse of the Lost and reveals special room locations on the map.
 - On new floor, extra room are created nearby special rooms.
 - All special rooms are considered as red rooms.
@@ -381,14 +381,14 @@
 
 ***
 
-- **Power Bomb** - Active (4 rooms) / Defeat **The Lamb** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/caa71b6d-8357-4723-836d-a5d2be01c7b0) **Power Bomb** - Active (4 rooms) / Defeat **The Lamb** as Tsukasa
 - Damages all enemies in the room.
 - Breaks all doors and objects.
 - Pulls pickups towards explosion point.
 
 ***
 
-- **Concentration** - Passive / Defeat **Boss Rush** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/0065c286-ac8f-4913-844c-b876bb83f667) **Concentration** - Passive / Defeat **Boss Rush** as Tsukasa
 - Prevents batteries to be picked up.
 - Hold Ctrl key to enter concentration mode.
   - While in concentration, Isaac cannot move and takes double amount of damage.
@@ -397,43 +397,43 @@
 
 ***
 
-- **Range System OS** - Trinket / Defeat **Hush** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/04004f76-2d0e-460f-a81d-6c6bbe6d31be) **Range System OS** - Trinket / Defeat **Hush** as Tsukasa
 - Massive range down, damage up.
 
 ***
 
-- **Plasma Beam** - Passive / Defeat **Mega Satan** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/416ced5c-c62c-4f0e-ae89-bfe65de8efd6) **Plasma Beam** - Passive / Defeat **Mega Satan** as Tsukasa
 - All Isaac's attacks deal 1.25x laser damage.
 - Prior laser damage ignores enemies' armor.
 
 ***
 
-- **Arcane Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/aa83224c-9f89-4e04-8812-a7143745a929) **Arcane Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Homing tears, and damage up.
 - 70% chance to deal extra damage.
 
 ***
 
-- **Advanced Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/f22d7cf6-0938-4e9b-b9d4-8f8cb96f5307) **Advanced Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Piercing tears, and damage up.
 - 25% chance to ignore enemy's armor.
 
 ***
 
-- **Mystic Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/fda7ba63-26e9-4f00-930a-23b6a52d5a49) **Mystic Crystal** - Passive / Defeat **Ultra Greed** as Tsukasa
 - Grants Glowing tears, and damage up.
 - Getting soul hearts beyond limit activates Holy Card effect (Max 5)
 
 ***
 
-- **Question Block** - Active (6 rooms) / Defeat **Ultra Greedier** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/436627ab-042b-413a-b0fe-bbf3e259210c) **Question Block** - Active (6 rooms) / Defeat **Ultra Greedier** as Tsukasa
 - While held, Isaac's damage system changes into Super Mario's one.
   - Lost Form > Normal Form > Magic Mushroom.
 - Using the item has a chance to spawn item.
 
 ***
 
-- **New Year Eve's Bomb** - Passive / Defeat **Delirium** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/0076b959-c67a-4c7e-8f2b-afbf6318f7dc) **New Year Eve's Bomb** - Passive / Defeat **Delirium** as Tsukasa
 - All explosions ignore enemies' armor.
 - Explosions already ignored armor deal 2x damage.
 - Using Hold as Tainted ??? consumes 3 Poops and holds a bomb.
@@ -441,7 +441,7 @@
 
 ***
 
-- **Phantom Cloak** - Active (special) / Defeat **Mother** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e7e8984c-5c8f-4cb5-a234-a9e5502768a6) **Phantom Cloak** - Active (special) / Defeat **Mother** as Tsukasa
 - Makes Isaac invisible for short time.
   - All enemies targeting Isaac will be confused while Isaac is invisible.
   - Still can take damage even while in invisible.
@@ -451,13 +451,13 @@
 
 ***
 
-- **Magma Blade** - Passive / Defeat **The Beast** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/bacfa80d-9741-4d19-a4cd-407206995ea2) **Magma Blade** - Passive / Defeat **The Beast** as Tsukasa
 - Slashes fire blade on tear attack.
 - +100% Damage multiplier for non-tear attacks
 
 ***
 
-- **Lunar Stone** - Passive / **Earn all 12 completion marks in Hard Mode as Tsukasa**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/87db877c-8255-42d3-8adf-158f3142ca2e) **Lunar Stone** - Passive / **Earn all 12 completion marks in Hard Mode as Tsukasa**
 - Reduces heart container limit to 8.
 - Grants additional Lunar gauge that gives Damage, Tears up that scales with it.
 - If damage is taken, Lunar Stone deactivates and lunar gauge starts deplete.
@@ -471,55 +471,55 @@
 
 ## Tainted Tsukasa Unlocks
 
-- **Isaac Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/865d3325-c0ba-4bcf-8d13-dae9feba38db) **Isaac Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Rebirth, and modded items.
 - Birthright is exception for this limit.
 
 ***
 
-- **Afterbirth Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/86d30586-03c7-4903-98f6-f970d2628bf3) **Afterbirth Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Afterbirth+, and modded items.
 - Birthright is exception for this limit.
 
 ***
 
-- **Repentance Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/4d55072c-2f16-4974-a685-6516d7b62fb8) **Repentance Cartridge** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Tsukasa
 - Isaac can only see TboI ~ Repentance items.
 
 ***
 
-- **Soul of Tsukasa** - Rune (12 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/1a9a80e8-d702-4bf6-ab9b-0f1123d9a104) **Soul of Tsukasa** - Rune (12 mimic charges) / Defeat **Boss Rush, Hush** as Tainted Tsukasa
 - Hangs a sword above Isaac's head, which doubles all pedestal items
   - Does not double Shop, Chest, or Devil deal items
 - After taking penalty damage, the sword has a chance to remove half of Isaac's items and turns into random character every frame
 
 ***
 
-- **Easter Egg** - Defeat **Mega Satan** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2f937d41-18ba-4870-8580-5dd3634354f3) **Easter Egg** - Defeat **Mega Satan** as Tainted Tsukasa
 - Some coins are replaced into purple coins, collecting spawns orbiting familiar that shoots homing tears.
 - Collecting more makes Easter Egg familiar stronger.
 
 ***
 
-- **Return Token** - Object / Defeat **Ultra Greedier** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e255c0ef-8063-43df-bb05-11cf518f8b4a) **Return Token** - Object / Defeat **Ultra Greedier** as Tainted Tsukasa
 - Resets the game status with all items intact.
 - Loses all health and pickups, including held trinkets.
 - Game timer also resets.
 
 ***
 
-- **Flash Shift** - Active (special) / Defeat **Delirium** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ab65510e-1e5c-471e-8d0b-9fe478b4d7ab) **Flash Shift** - Active (special) / Defeat **Delirium** as Tainted Tsukasa
 - Shifts Isaac to 4 directions.
 - After 3 Shifts needs to be recharged.
 
 ***
 
-- **Siren's Badge** - Trinket / Defeat **Mother** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/12966f0f-1a6b-4115-92f1-c277155d6a81) **Siren's Badge** - Trinket / Defeat **Mother** as Tainted Tsukasa
 - Prevents any contact damage.
 
 ***
 
-- **Elixir of Life** - Passive / Defeat **The Beast** as Tainted Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6fc5ac8a-fdc9-4d11-bb3b-2778c6a4b16a) **Elixir of Life** - Passive / Defeat **The Beast** as Tainted Tsukasa
 - Removes Invincibility frames.
 - Heals health rapidly.
 
