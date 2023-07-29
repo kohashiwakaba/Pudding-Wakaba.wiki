@@ -367,7 +367,7 @@
 
 ***
 
-![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/eaea2ec9-509f-493e-8904-0a5bf7950b35) **Beetlejuice** - Active (6 rooms) / Defeat **Satan** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/856865e2-62a4-4279-a9b6-74b505b8014a) **Beetlejuice** - Active (6 rooms) / Defeat **Satan** as Tsukasa
 - Reveals all pills.
 - On use, changes some pill effects.
 
@@ -381,7 +381,7 @@
 
 ***
 
-![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/caa71b6d-8357-4723-836d-a5d2be01c7b0) **Power Bomb** - Active (4 rooms) / Defeat **The Lamb** as Tsukasa
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/32ab30af-4102-465f-8ea4-28a6485a2bc3) **Power Bomb** - Active (4 rooms) / Defeat **The Lamb** as Tsukasa
 - Damages all enemies in the room.
 - Breaks all doors and objects.
 - Pulls pickups towards explosion point.
