@@ -527,86 +527,86 @@
 
 ## Richer Unlocks
 
-- **Firefly Lighter** - Passive / Defeat Mom's Heart in Hard Mode as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/db9efa4c-fe4c-48dd-bf9c-1fbc6b72179c) **Firefly Lighter** - Passive / Defeat Mom's Heart in Hard Mode as Richer
 - Range, luck up
 - Curse of Darkness immunity
 
 ***
 
-- **Sweets Catalog** - Active (4 rooms) / Defeat **Isaac** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ccd9592a-1f62-4cc4-a8ff-bdd7f5a9d79d) **Sweets Catalog** - Active (4 rooms) / Defeat **Isaac** as Richer
 - Grants random weapon for current room.
 
 ***
 
-- **Anti Balance** - Passive / Defeat **Satan** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/841355de-598a-405b-bf7c-3c08759ca9e6) **Anti Balance** - Passive / Defeat **Satan** as Richer
 - Makes all pills as Horse variant.
 
 ***
 
-- **Double Invader** - Passive / Defeat **???** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8b012d07-6978-4dad-bcdf-7f5638df8671) **Double Invader** - Passive / Defeat **???** as Richer
 - Damage way up, but prevents Devil/Angel room to be opened.
 
 ***
 
-- **Venom Incantation** - Passive / Defeat **The Lamb** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/1230e562-94bd-41fd-8620-b6b372d33de4) **Venom Incantation** - Passive / Defeat **The Lamb** as Richer
 - Poison/Burn damage has chance to instakill enemies/bosses.
 - Does not work with major bosses.
 
 ***
 
-- **Bunny Parfait** - Passive / Defeat **Boss Rush** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/07eee832-d889-4578-9009-3fec20ec12e4) **Bunny Parfait** - Passive / Defeat **Boss Rush** as Richer
 - Random item effect depending on current room's number.
 
 ***
 
-- **Richer's Uniform** - Active (4 rooms) / Defeat **Hush** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/72d0a5c9-ddfd-4e6c-8745-e32e9776d2d1) **Richer's Uniform** - Active (4 rooms) / Defeat **Hush** as Richer
 - Activates different effect depending on room type/status Isaac is in.
 
 ***
 
-- **3D Printer** - Active (12 rooms) / Defeat **Mega Satan** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/9bdcee90-759c-4339-aab2-65a04c622f51) **3D Printer** - Active (12 rooms) / Defeat **Mega Satan** as Richer
 - Copies/Gulps current held trinket.
 
 ***
 
-- **Clensing Foam** - Passive / Defeat **Ultra Greed** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/cdaa7e26-0773-4dcc-ae60-1be44a0d2633) **Clensing Foam** - Passive / Defeat **Ultra Greed** as Richer
 - Removes champion status, poisons nearby enemies.
   - All enemies are affected in water rooms, but poison damage is reduced.
 
 ***
 
-- **Lil Richer** - Familiar / Defeat **Ultra Greedier** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/d2e914ec-89c5-4a40-996d-b90a0903ce2f) **Lil Richer** - Familiar / Defeat **Ultra Greedier** as Richer
 - Shoots chasing tears
 - Stores extra charge after clearing a room (max 16)
 - Automatically consumes stored ones for uncharged actives
 
 ***
 
-- **Prestige Pass** - Passive / Defeat **Delirium** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/c8d8cd24-f790-48d5-b4e2-0c1f752382f5) **Prestige Pass** - Passive / Defeat **Delirium** as Richer
 - Spawns Crystal restock in several special rooms.
   - Crystal restock machines spawned by this item have less rerolls than normal variant.
 
 ***
 
-- **Cunning Paper** - Active (2 rooms) / Defeat **Mother** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/16c4670a-edef-4dbd-bfd4-99971e8ef824) **Cunning Paper** - Active (2 rooms) / Defeat **Mother** as Richer
 - Activates random card effect.
 
 ***
 
-- **Self Burning** - Defeat **The Beast** as Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/4480fc4a-db20-4af8-9a6a-fa813f275b13) **Self Burning** - Defeat **The Beast** as Richer
 - Burns YOU on use, immune to all damage except for projectiles, but drains a half heart per 20 seconds#getting hit by projectile cancels burn effect
   - #Blood Donation machine (or similar), or Sacrifice rooms works normally"
 
 ***
 
-- **Rabbit Ribbon** - Passive / **Earn all 12 completion marks in Hard Mode as Richer**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a9235430-687f-4c10-b839-0ae45c9e87aa) **Rabbit Ribbon** - Passive / **Earn all 12 completion marks in Hard Mode as Richer**
 - Changes curses into Richer's variant.
 
 ***
 
 ## Tainted Richer Unlocks
 
-- **Star Reversal** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/10e94386-74a2-4c3b-9028-ca2aeb908633) **Star Reversal** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
 
 ***
 
@@ -618,11 +618,11 @@
 
 ***
 
-- **Trial Stew** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/408b29d4-d900-4f1c-87b1-951773a04c3b) **Trial Stew** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Richer
 
 ***
 
-- **Water-Flame** - Active (6 rooms) / Defeat **Delirium** as Tainted Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ab1820a2-0212-466d-93a3-dd657869b067) **Water-Flame** - Active (6 rooms) / Defeat **Delirium** as Tainted Richer
 
 ***
 
@@ -630,69 +630,69 @@
 
 ***
 
-- **The Winter Albireo** - Passive / Defeat **The Beast** as Tainted Richer
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/522aa835-d94c-4439-8b32-d49fdd1e63f0) **The Winter Albireo** - Passive / Defeat **The Beast** as Tainted Richer
 
 ***
 
 ## Challenge Unlocks
 
-- **Eye of Clock** - Passive / Complete **[w01] Electric Disorder**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ea3271d3-454c-47f9-b985-af5c2a489155) **Eye of Clock** - Passive / Complete **[w01] Electric Disorder**
 
 ***
 
-- **Plumy** - Familiar / Complete **[w02] Berry Best Friend**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/16d4e55a-f026-40e0-9ebb-45b35f617590) **Plumy** - Familiar / Complete **[w02] Berry Best Friend**
 
 ***
 
-- **Delimiter** - Trinket / Complete **[w04] Mine Stuff**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/664123c3-85d3-4568-a543-e836b1640cc9) **Delimiter** - Trinket / Complete **[w04] Mine Stuff**
 
 ***
 
-- **Neko Figure** - Passive / Complete **[w05] Black Neko Dreams**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2f227b9e-b511-4fd4-a99e-3ea6f28b9424) **Neko Figure** - Passive / Complete **[w05] Black Neko Dreams**
 
 ***
 
-- **Micro Doppelganger** - Active (6 rooms) / Complete **[w06] Doppelganger**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3bce780d-e457-4ba6-b7b1-7b529afa34a4) **Micro Doppelganger** - Active (6 rooms) / Complete **[w06] Doppelganger**
 
 ***
 
-- **Dimension Cutter** - Trinket / Complete **[w07] Delirium**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7bf4ceaf-ae1c-47c0-8499-d1cde068a16a) **Dimension Cutter** - Trinket / Complete **[w07] Delirium**
 
 ***
 
-- **Lil Wakaba** - Familiar / Complete **[w08] Sisters from Beyond**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3f0011fc-361f-4056-9de5-c831ed8a1681) **Lil Wakaba** - Familiar / Complete **[w08] Sisters from Beyond**
 
 ***
 
-- **Executioner** - Passive / Complete **[w10] Rush Rush Hush**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3d3ff8d8-7b97-4118-9b95-710eedb3cac3) **Executioner** - Passive / Complete **[w10] Rush Rush Hush**
 
 ***
 
-- **Apollyon Crisis** - Active (6 rooms) / Complete **[w11] Apollyon Crisis**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/d6b2fdcf-a3af-4ad8-a1aa-8f52550a9b4d) **Apollyon Crisis** - Active (6 rooms) / Complete **[w11] Apollyon Crisis**
 
 ***
 
-- **Isekai Definition** - Active (6 rooms) / Complete **[w12] Delivery System**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6304a239-93ac-4152-b120-034e2c03d950) **Isekai Definition** - Active (6 rooms) / Complete **[w12] Delivery System**
 
 ***
 
-- **Balance ecnalaB** - Active (instant) / Complete **[w13] Calculation**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/27cc7205-00a7-46a4-a94d-26c72dd85b0b) **Balance ecnalaB** - Active (instant) / Complete **[w13] Calculation**
 
 ***
 
-- **Lil Mao** - Familiar / Complete **[w14] Hold Me**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/afe91783-669f-40a8-98e3-2e50f6b84fb1) **Lil Mao** - Familiar / Complete **[w14] Hold Me**
 
 ***
 
-- **Richer's Flipper** - Active (3 rooms) / Complete **[w15] Even or Odd**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/dd194e9b-f0c9-4819-aa59-d74438348d39) **Richer's Flipper** - Active (3 rooms) / Complete **[w15] Even or Odd**
 
 ***
 
-- **Richer's Necklace** - Passive / Complete **[w16] Runaway Pheromones**
+![richernecklace](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e2d5b198-3294-487d-bd3a-88742a998f06) **Richer's Necklace** - Passive / Complete **[w16] Runaway Pheromones**
 
 ***
 
-- **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/45bb23fe-8bf3-4605-93cd-2e531e3bfad6) **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
 
 ***
 
