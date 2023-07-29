@@ -688,6 +688,10 @@
 
 ***
 
+- **Richer's Necklace** - Passive / Complete **[w16] Runaway Pheromones**
+
+***
+
 - **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
 
 ***
