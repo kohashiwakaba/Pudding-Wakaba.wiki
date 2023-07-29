@@ -1,54 +1,54 @@
 ## Default Items
 
-- **Mysterious Game CD** - Passive / Unlocked by default
+![gamecd](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7ef1c3f1-f0bf-4e0c-8d6f-e7a307bca274) **Mysterious Game CD** - Passive / Unlocked by default
 - All stats up, but room has slightly different color.
 
 ***
 
-- **D6 Plus** - Active (4 rooms) / Unlocked by default
+![d6plus](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/80a6b726-1f9e-4962-857a-91f0e3b14371) **D6 Plus** - Active (4 rooms) / Unlocked by default
 - Invokes Soul of Isaac effect, making all pedestals in the room having 2 choices each.
 
 ***
 
-- **D6 Chaos** - Active (1 room) / Unlocked by default
+![d6chaos](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/81a35541-eb0a-497c-8292-836ecdaca52e) **D6 Chaos** - Active (1 room) / Unlocked by default
 - Invokes Soul of Isaac effect x9, making all pedestals in the room having 10 choices each, with extreme fast reroll speed.
 
 ***
 
-- **Lil Moe** - Familiar / Unlocked by default
+![lilmoe](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/0cb1ddda-18a5-4d88-bc81-d74d60b3e676) **Lil Moe** - Familiar / Unlocked by default
 - Shoots random effect tears that orbit with herself.
 
 ***
 
-- **Lil Shiva** - Familiar / Unlocked by default
+![lilshiva](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a7ae9c66-abb3-417a-b3e0-411c07d5029a) **Lil Shiva** - Familiar / Unlocked by default
 - Shoots 5 lachryphagy tears that can be combined very fast.
 
 ***
 
-- **Maijima Mythology** - Active (5 seconds) / Unlocked by default
+![maijimamythology](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/94ce0cce-c0fb-4a08-9c2d-93d7fb6f0e4d) **Maijima Mythology** - Active (5 seconds) / Unlocked by default
 - Activates random book effect.
 - Effects are chosen between 5 books.
   - These books are predefined per game.
 
 ***
 
-- **Deja Vu** - Passive / Unlocked by default
+![dejavu](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/4cd3a7a4-04b6-4724-990b-60ff2f128e59) **Deja Vu** - Passive / Unlocked by default
 - 25% chance to reroll pedestals into items that Isaac already has.
 
 ***
 
-- **Moe's Muffin** - Passive / Unlocked by default
+![moemuffin](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/cc365bfe-3e3d-4a46-8691-3d117ea7474a) **Moe's Muffin** - Passive / Unlocked by default
 - HP, Damage, Range up
 
 ***
 
-- **Syrup** - Active (special) / Unlocked by default
+![syrup](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7295833b-8619-4f53-a8eb-da4bbdbe22ea) **Syrup** - Active (special) / Unlocked by default
 - Flight, Damage, Range up, but Speed down while held.
 - Does not have on use effects, making the item occupy active slot.
 
 ***
 
-- **Curse of The Tower 2** - Passive / Unlocked by default
+![curseofthetower2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/35238061-d592-4cfc-b588-ac331cf29342) **Curse of The Tower 2** - Passive / Unlocked by default
 - All Troll bombs become Golden Troll Bombs.
 - Isaac always have Golden Bombs.
 - Taking damage spawns Golden Troll bomb.
@@ -56,25 +56,25 @@
 
 ***
 
-- **See Des Bischofs** - Passive / Unlocked by default
+![lakeofbishop](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/818382c9-e4e5-4118-9c6b-3b36b8fd281e) **See Des Bischofs** - Passive / Unlocked by default
 - Spawns Book of Virtues Wisp every 4 rooms.
 - Respawns as Tainted Tsukasa on death (does not need to be unlocked)
 
 ***
 
-- **Jar of Clover** - Passive / Unlocked by default
+![jarofclover](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6758bfbe-2849-40bb-aec5-e132a94625ac) **Jar of Clover** - Passive / Unlocked by default
 - +1 luck every 2 ingame timer.
 - Respawns as Wakaba on death.
 
 ***
 
-- **Crisis Boost** - Passive / Unlocked by default
+![crisisboost](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/350a8182-40e7-49ac-9c94-2c6ae2d962ab) **Crisis Boost** - Passive / Unlocked by default
 - +1 fire rate.
 - Less health, more damage.
 
 ***
 
-- **Onsen Towel** - Passive / Unlocked by default
+![onsentowel](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ba7b351c-ef43-4b04-af86-cf2d5030fa04) **Onsen Towel** - Passive / Unlocked by default
 - +1 Soul Heart
 - Per 60 game timer secs, 45% chance to heal half of soul heart.
 
