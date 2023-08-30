@@ -63,7 +63,7 @@
 ***
 
 ![jarofclover](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6758bfbe-2849-40bb-aec5-e132a94625ac) **Jar of Clover** - Passive / Unlocked by default
-- +1 luck every 2 ingame timer.
+- +1 luck every 2 min as ingame timer.
 - Respawns as Wakaba on death.
 
 ***
@@ -88,7 +88,7 @@
 
 ***
 
-![counter](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/fe84daa2-a1ab-419c-a487-bb3d70e30388) **Counter** - Active (5 seconds) / Defeat **Isaac** as Wakaba
+![counter](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/fe84daa2-a1ab-419c-a487-bb3d70e30388) **Counter** - Active (8 seconds) / Defeat **Isaac** as Wakaba
 - On use, activates a shield that counters into laser attack.
 - While held, automatically uses the item.
   - The item won't be used if Isaac has other shields active.
@@ -119,7 +119,7 @@
 ***
 
 ![colorjoker](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/8a3033a5-5c57-45e9-8b2d-49b2d03f4956)**Color Joker** - Card (6 mimic charges) / Defeat **Hush** as Wakaba
-- Sets Broken Hearts to 6.
+- Sets Broken Hearts to 6, or half of total health limit if not possible.
 - Spawns 3 collectibles and 8 cards.
 
 ***
@@ -218,6 +218,7 @@
 ![bitcoin2](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/b14922aa-1caa-4f39-8a9d-d85cd388e642)**Bitcoin II** - Trinket / Defeat **Mother** as Tainted Wakaba
 - All stats are shuffled on room enter.
 - All consumables are shuffled.
+- Once dropped or smelted, the trinket disappears.
 
 ***
 
@@ -296,7 +297,7 @@
 ![vintagethreat](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/f57ceaf2-4b99-44b0-b74d-be652d6f2673) **Vintage Threat** - Passive / Defeat **Mother** as Shiori
 - On death, revives as Tainted Shiori.
 - After revival, grants 4 Damocles swords.
-  - After taking penalty Damage, The sword falls immediately, kills her instantly, ends the game REGARDLESS OF EXTRA LIVES OR REMANING PLAYERS!
+  - After taking penalty Damage, The sword falls immediately, kills her instantly, ends the game **REGARDLESS OF EXTRA LIVES OR REMANING PLAYERS!**
 
 ***
 
@@ -461,7 +462,7 @@
 - Reduces heart container limit to 8.
 - Grants additional Lunar gauge that gives Damage, Tears up that scales with it.
 - If damage is taken, Lunar Stone deactivates and lunar gauge starts deplete.
-  - Soul hearts are automatically used for recover lunar gauge.
+  - Room clears slightly recover lunar gauge, clearing Boss rooms refills completely.
 - Unlimited lives as long as Isaac holds Lunar Stone.
 - Lunar Stone is removed when gauge depletes.
 - Prevents Penalty effects from damage.
@@ -577,7 +578,7 @@
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/d2e914ec-89c5-4a40-996d-b90a0903ce2f) **Lil Richer** - Familiar / Defeat **Ultra Greedier** as Richer
 - Shoots chasing tears
-- Stores extra charge after clearing a room (max 16)
+- Stores extra charge after clearing a room (max 12)
 - Automatically consumes stored ones for uncharged actives
 
 ***
@@ -601,20 +602,27 @@
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/a9235430-687f-4c10-b839-0ae45c9e87aa) **Rabbit Ribbon** - Passive / **Earn all 12 completion marks in Hard Mode as Richer**
 - Changes curses into Richer's variant.
+- Stores extra charge after clearing a room (max 16)
+- Automatically consumes stored ones for uncharged actives
 
 ***
 
 ## Tainted Richer Unlocks
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/10e94386-74a2-4c3b-9028-ca2aeb908633) **Star Reversal** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
+- Drop the trinket in Treasure room will convert it into Planetarium item.
 
 ***
 
 - **Soul of Richer** - Rune (? mimic charges) / Defeat **Boss Rush, Hush** as Tainted Richer
+- Grants maximum 6 Item Wisps.
+  - Items are guaranteed to be at least Quality 2.
 
 ***
 
 - **Crystal Restock Machine** - Defeat **Mega Satan** as Tainted Richer
+- Can be bombed, or spend 5 coins to reroll.
+- Depending of type, only certain amounts of reroll can be used.
 
 ***
 
@@ -623,14 +631,24 @@
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ab1820a2-0212-466d-93a3-dd657869b067) **Water-Flame** - Active (6 rooms) / Defeat **Delirium** as Tainted Richer
+- Copies nearest collectible into Item Wisp if possible.
 
 ***
 
-- **(Placeholder)** - Trinket / Defeat **Mother** as Tainted Richer
+- **Eternity Cookie** - Trinket / Defeat **Mother** as Tainted Richer
+- All timed pickups remain permanently.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/522aa835-d94c-4439-8b32-d49fdd1e63f0) **The Winter Albireo** - Passive / Defeat **The Beast** as Tainted Richer
+- Special Planetariums always appear on every floor until Sheol/Cathedral.
+- Each special Planetariums has different item pool depending of current floor.
+  - Odd floors hold Treasure room items.
+  - Even floors hold Planetarium items.
+  - Blue Womb floor holds Secret room items.
+  - Sheol holds Devil room items.
+  - Cathedral holds Angel room items.
+- On Greed mode, Special Planetariums replaces Golden Treasure rooms.
 
 ***
 
