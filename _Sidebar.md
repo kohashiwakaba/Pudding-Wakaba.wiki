@@ -4,6 +4,7 @@
 - [[Shiori|shiori]] ([[Tainted|Tainted Shiori]])
 - [[Tsukasa|tsukasa]] ([[Tainted|Tainted Tsukasa]])
 - [[Richer|richer]] ([[Tainted|Tainted Richer]])
+- ??? (Tainted)
 # Contents
 - [[Items|Items]]
 - Challenges
@@ -19,6 +20,8 @@
 - 와카바 (알트)
 - 시오리 (알트)
 - 츠카사 (알트)
+- 리셰 (알트)
+- ??? (알트)
 # 컨텐츠
 - 아이템
 - 챌린지
