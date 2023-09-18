@@ -655,34 +655,49 @@
 ## Challenge Unlocks
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ea3271d3-454c-47f9-b985-af5c2a489155) **Eye of Clock** - Passive / Complete **[w01] Electric Disorder**
+- 3 laser rings orbit around Isaac.
+- Additional lasers are fired for firing direction from each orbiting lasers.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/16d4e55a-f026-40e0-9ebb-45b35f617590) **Plumy** - Familiar / Complete **[w02] Berry Best Friend**
+- A Baby Plum familiar that follows Isaac.
+- Shoots projectiles for firing direction in front of Isaac.
+- Taking too much damage make it inactive for few seconds.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/664123c3-85d3-4568-a543-e836b1640cc9) **Delimiter** - Trinket / Complete **[w04] Mine Stuff**
+- Makes pillar, spike rocks into normal rocks.
+- Makes Tinted Rocks automatically destroyed.
+- Some normal rocks are turned into Tinted Rocks afterwards.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/2f227b9e-b511-4fd4-a99e-3ea6f28b9424) **Neko Figure** - Passive / Complete **[w05] Black Neko Dreams**
+- Damage Down
+- All damage except explosive ignores enemies' armor.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3bce780d-e457-4ba6-b7b1-7b529afa34a4) **Micro Doppelganger** - Active (6 rooms) / Complete **[w06] Doppelganger**
+- Spawns 12 MinIsaacs(from Giant Cell).
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/7bf4ceaf-ae1c-47c0-8499-d1cde068a16a) **Dimension Cutter** - Trinket / Complete **[w07] Delirium**
+- On entering uncleared room has a chance to spawn Delirious boss for current room.
+- Allows Chaos Card to damage Delirium, The Beast.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3f0011fc-361f-4056-9de5-c831ed8a1681) **Lil Wakaba** - Familiar / Complete **[w08] Sisters from Beyond**
+- A familiar that shoots ring lasers.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/3d3ff8d8-7b97-4118-9b95-710eedb3cac3) **Executioner** - Passive / Complete **[w10] Rush Rush Hush**
+- Extreme low chance to erase the enemy for current run.
 
 ***
 
