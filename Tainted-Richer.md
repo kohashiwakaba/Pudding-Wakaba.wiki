@@ -28,6 +28,18 @@ _**Rabbit ear of addiction**_
 - Tainted Richer's ribbon changes default curse into another, or adds advantage from curses.
 - Other ablilites from Rabbit Ribbon is not available for Tainted Richer. Obtaining the item still activates it though.
 
+_**Star Reversed**_
+- Tainted Richer CANNOT see Treasure rooms unless the floor originally had 2 or more treasure rooms.
+- While playing as Tainted Richer, all treasure rooms are replaced by special Planetariums.
+- Rabbey-Planetariums have Crystal Restock machines, and white flame that turns her to Lost state.
+- Depending of floor, item pedestals from Rabbey-Planetariums takes from different item pools
+  - Odd floors (include Womb I) : Treasure Room
+  - Even floors (include Womb II) : Planetarium
+  - Blue Womb : Secret Room
+  - Sheol : Devil Room
+  - Cathedral : Angel Room
+  - Greed Mode : Replaces golden Treasure room. Does not appear in The Shop.
+
 _**Birthright** - No Curses, Longer Sweets_
 - Wisps converted from pedestals has more durability.
 - Wisps consumed into passives are doubled.
