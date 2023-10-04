@@ -31,6 +31,8 @@ _**Rabbit ear of addiction**_
 _**Star Reversed**_
 - Tainted Richer CANNOT see Treasure rooms unless the floor originally had 2 or more treasure rooms.
 - While playing as Tainted Richer, all treasure rooms are replaced by special Planetariums.
+  - Crystal Restock machines acts same as vanilla Restock machines in Treasure Rooms, but can be used for 5 coins, or bombing itself.
+  - Crystal Restock machines have fixed amount of use depending on its color.
 - Rabbey-Planetariums have Crystal Restock machines, and white flame that turns her to Lost state.
 - Depending of floor, item pedestals from Rabbey-Planetariums takes from different item pools
   - Odd floors (include Womb I) : Treasure Room
