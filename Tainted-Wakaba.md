@@ -22,6 +22,7 @@ _**Wakaba's Nemesis**_
 - All deal rooms are Devil rooms.
   - This prevents any method to get Angel rooms, including Eucharist, sacrifice rooms, etc.
 - Every time Tainted Wakaba gets collectible, her damage temporarily increases, but reduces her other stats permantly.
+- All collectible for sale requires Soul hearts. Instead, the price is reduces to their original heart prices respectively.
 
 _**Eat Heart**_
 - Making her heart as prey, dealing enemies charges the heart.
