@@ -80,6 +80,12 @@
 
 ***
 
+- **Richer's Report Card** - Trinket / Unlocked by default
+- +5 Luck
+- -0.5 Luck every penalty damage. Reduced Luck is restored on new floor.
+
+***
+
 ## Wakaba Unlocks
 
 ![clover](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e47f62e9-d27c-46ae-a771-01b5396e1218) **Clover** - Trinket / Defeat Mom's Heart in Hard Mode as Wakaba
@@ -356,8 +362,9 @@
 
 ## Tsukasa Unlocks
 
-![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/74ad9244-b05b-4aec-923a-bbc4b4741141) **Murasame** - Active (12 rooms) / Defeat Mom's Heart in Hard Mode as Tsukasa
-- Guarantees Devil/Angel room to be spawned.
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/74ad9244-b05b-4aec-923a-bbc4b4741141) **Murasame** - Passive / Defeat Mom's Heart in Hard Mode as Tsukasa
+- Guarantees Devil **AND** Angel room to be spawned.
+  - Once entered one, the other one disappears.
 - Allows Angel rooms even after devil deals.
 
 ***
@@ -611,6 +618,7 @@
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/10e94386-74a2-4c3b-9028-ca2aeb908633) **Star Reversal** - Trinket / Defeat **Isaac, Satan, ???, The Lamb** as Tainted Richer
 - Drop the trinket in Treasure room will convert it into Planetarium item.
+- If gulped/smelted, Pressing drop button to remove it and spawn a Planetarium item.
 
 ***
 
@@ -627,11 +635,15 @@
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/408b29d4-d900-4f1c-87b1-951773a04c3b) **Trial Stew** - Card (8 mimic charges) / Defeat **Ultra Greedier** as Tainted Richer
+- Removes all of her health except half heart.
+- Gives 8 of 'Trial stacks', which gives huge damage, tears up per stack.
+  - As long as Isaac has Trial Stacks, room clears fully charge active items, but removes 1 of trial stack.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/ab1820a2-0212-466d-93a3-dd657869b067) **Water-Flame** - Active (6 rooms) / Defeat **Delirium** as Tainted Richer
-- Copies nearest collectible into Item Wisp if possible.
+- Copies nearest collectible into 2 Item Wisps if possible.
+- Original item pedestal is untouched.
 
 ***
 
@@ -702,18 +714,28 @@
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/d6b2fdcf-a3af-4ad8-a1aa-8f52550a9b4d) **Apollyon Crisis** - Active (6 rooms) / Complete **[w11] Apollyon Crisis**
+- Activates Void and Abyss for the same time.
+- Single Abyss locust will be spawned if there are no pedestals to absorb.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/6304a239-93ac-4152-b120-034e2c03d950) **Isekai Definition** - Active (6 rooms) / Complete **[w12] Delivery System**
+- Spawns blue type of Lil Clot.(Tainted Eve's ability)
+- Max 10 clots can be spawned.
+- Heals all spawned Lil Clots.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/27cc7205-00a7-46a4-a94d-26c72dd85b0b) **Balance ecnalaB** - Active (instant) / Complete **[w13] Calculation**
+- Consumes 5 coins and gains 1 of each Key, and Bomb.
+- Moves 1 of Key/Bomb to less variant if no coins to cost.
+  - if key count is more than bomb's, costs 1 key and gain 1 bomb, and vice versa.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/afe91783-669f-40a8-98e3-2e50f6b84fb1) **Lil Mao** - Familiar / Complete **[w14] Hold Me**
+- Can't move herself, must pick up her and throw for attack direction.
+- Always have Brimstone ring nearby her.
 
 ***
 
@@ -722,27 +744,40 @@
 ***
 
 ![richernecklace](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e2d5b198-3294-487d-bd3a-88742a998f06) **Richer's Necklace** - Passive / Complete **[w16] Runaway Pheromones**
+- Missed tears have Dogma laser that targets random enemy.
 
 ***
 
 ![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/45bb23fe-8bf3-4605-93cd-2e531e3bfad6) **Wakaba's Double Dreams** - Active (instant) / Complete **[w99] True Purist Girl**
+- While held, Devil/Angel rooms no longer appear.
+- On use, changes Wakaba's Dream pool. The dream pool appears on the book itself.
+  - Future collectibles, such as item pedestals will be appeared from the dream pool.
+- Room clears have a chance to spawn Wakaba's Dream Card.(Max 13 rooms, ignores unlock check)
 
 ***
 
 ## Misc items
 
 - **Bring me there** - Trinket / Unlocked by default
+- Tears up
+- Replaces Mom's boss room in Mausoleum/Gehenna II into Dad's Note room.
+  - If ForceVoid option is set, it will always appear in the starting room of Mines/Ashpit II, and Mausoleum/Gehenna I. (Can be disabled in mod config)
 
 ***
 
 - **Clover Shard** - Passive / Only available in **[w14] Hold Me!**
+- Damage up
 
 ***
 
 - **Wakaba's Curfew** - Active (30 seconds) / Only available in **[w98] Hyper Random**
+- Force actives if Wakaba takes damage, room clear, or charged.
+- On used, 'Flips' Wakaba and her Tainted variant, rerolls all of her held items, and activates all dice effects except D1, D7, Spindown.
 
 ***
 
 - **Eden's Sticky Note** - Active (one time use) / Complete **[w98] Hyper Random**
+- Once unlocked, Tainted Eden will start with this item. (Can be disabled in mod config)
+- On use, moves current active item into pocket slot, and gives Birthright item, to prevent future rerolls before usage.
 
 ***
