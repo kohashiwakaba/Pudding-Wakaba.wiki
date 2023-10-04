@@ -30,6 +30,7 @@ _**Rabbit Ribbon Curses**_
 - **Curse of Amnesia** : Replaces Curse of The Maze. Sometimes a cleared room turns itself into uncleared state. She needs to clear the room again. Does not affect special rooms.
   - In Stage API stages, This occurs for entered room.
 - **Curse of Magical Girl** : Replaces Curse of The Unknown. All enemies are graded down, but she is in permanent white-flame state.
+  - Richer can use Donation machines/IV Bag/Demon beggars/Confessionals, Curse rooms, and Sacrifice room spikes even while in white-flame state.
 - **Curse of Labyrinth** : Makes more special rooms to be appeared. 
 
 _**Birthright** - No Curses, Longer Sweets_
