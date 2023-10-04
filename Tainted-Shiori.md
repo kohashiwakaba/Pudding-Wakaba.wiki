@@ -34,7 +34,7 @@ _**Minerva's Aura**_
 - Friendly enemies near Tainted Shiori recovers their health.
 - On True Co-op, other players nearby Tainted Shiori gain damage, tears up, and homing.
 
-_**Birthright** - Trace for knowledge_
+_**Birthright** - Luminous Connection_
 - Halves key requirements for active items
 - Unlocks her aura to make it also effective to herself.
 
