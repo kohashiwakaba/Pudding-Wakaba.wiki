@@ -7,6 +7,7 @@ Minerva, from _The World God only Knows - Wakagi Tamaki_ is one of the 6 goddess
 ## Traits
 _**Base stats**_
 - Damage multiplier : **0.2x**
+- Cannot have heart containers, and will be converted to Soul Hearts.
 
 _**Starting items**_
 - Book of Conquest
