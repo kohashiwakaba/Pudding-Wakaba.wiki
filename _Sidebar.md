@@ -1,4 +1,4 @@
-# Home
+# [[Home]]
 # Characters
 - [[Wakaba|wakaba]] ([[Tainted|Tainted Wakaba]])
 - [[Shiori|shiori]] ([[Tainted|Tainted Shiori]])
