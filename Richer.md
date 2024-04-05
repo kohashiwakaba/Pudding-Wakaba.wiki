@@ -22,7 +22,8 @@ _**Rabbit ear of addiction**_
 - Richer is strangely addicted by Rabbit ears, with her ribbon.
 - Her ribbon changes default curse into another, or adds advantage from curses.
 - Her ribbon also preserves active item charges for later uses.
-  - Maximum charges can be preserved is 20.
+  - Maximum charges can be preserved is 16.
+  - Cannot be charged along with Lil Richer, but max charge preserved is merged.
 
 _**Rabbit Ribbon Curses**_
 - **Curse of Sniper** : Replaces Curse of Darkness. Richer cannot see any of her weapons. So she needs to predict where to shoot. However, She grants some stats up and deal more damage for faraway enemies.
@@ -35,7 +36,7 @@ _**Rabbit Ribbon Curses**_
 
 _**Birthright** - No Curses, Longer Sweets_
 - Items granted by Sweets Catalog lasts whole floor, rather than current room.
-- Prevents curses.
+- Some Rabbit curses are weakened.
 
 ## Unlocks
 
