@@ -7,9 +7,9 @@ _**Base stats**_
 - Damage multiplier : 0.7x
 - Speed : +1.25
 - Tears : +3.00
-- Luck : -5.00
+- **Luck : -5.00**
 - Black Hearts : 3
-- Cannot have heart containers, and will be converted to Black Hearts.
+- Cannot have heart containers, and will be converted to Soul Hearts.
 
 _**Starting items**_
 - Eat Heart
