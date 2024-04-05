@@ -29,15 +29,16 @@ _**Lunar Stone**_
   - Lunar Power gives her small damage and tears up.
 - Tsukasa's Lunar Stone is very sensitive. Taking any damage will make it deactivate.
   - While deactivated, Lunar Stone emits poison gas that damages enemies.
-- Getting Soul Hearts will recover it, and will make reactivate.
+- Clearing rooms will recover the gauge, while recovered enough will make reactivate.
+  - Clearing Boss room will fully recover the gauge, and reactivate instantly.
 - Tsukasa has infinite lives as long as she holds Lunar Stone
-  - **Tsukasa gets game over when Lunar Stone's gauge gets 0%.**
+  - **Tsukasa gets game over when Lunar Stone's gauge gets 0% unless she has extra life items.**
 
 _**Concentration**_
 - Tsukasa cannot pick up Lil' Batteries for charging active items
 - Instead, she can concentrate for charging active items instantly by holding Drop button.
-- While concentration, she cannot move and takes double damage.
-- Concentration can be used repeatedly, but charge time is increased every time she concentrates.
+- While concentration, she cannot move and takes double damage, **and the game timer accelerates**.
+- Concentration can not be used repeatedly, and charge time is increased every time she concentrates. This can be reduced from room clears.
 - Tsukasa get small range up from concentration. This allows Tsukasa hit far enemies.
 
 _**Birthright** - Brighter Luna_
