@@ -19,7 +19,7 @@ _**Broken Hearts**_
 - Wakaba cannot get more than 3 hearts, all other hearts are filled with Broken Hearts.
 - If a Confessional is in the room, all broken hearts are removed temporarily. Broken Hearts are reverted if all Confessionals are gone.
 - Adding/Removing Broken Hearts has no effect for Wakaba. But will remove rightmost hearts if the limit exceeds.
-- If REPENTOGON is enabled, Broken Hearts no longer appear for Wakaba, total heart limit will still apply as before.
+- If [REPENTOGON](https://repentogon.com/) is enabled, Broken Hearts no longer appear for Wakaba, total heart limit will still apply as before.
 
 _**Wakaba's Blessing**_
 - Thanks to her high lucky tendencies, her blessing also makes her run very lucky.
