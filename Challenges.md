@@ -1,77 +1,33 @@
-### w01 - Electric Disorder
+Challenges are special runs which implements a unique condition to it, whether it be granting the player a set of starting items and/or giving them a handicap in some way.
+
+Pudding & Wakaba mod introduces 16 main challenges, 2 'finale' challenges, and 2 bonus challenges.
+All challenges except bonus have the completion of each one rewarding the player with an unlock.
+
+Unlike other mods, difficulty from P&W challenges isn't always harder than normal playthrough.
 
 ***
+## Main challenges
+- [[Electric Disorder (w01)]]
+- [[Berry Best Friend (w02)]]
+- [[Pull and Pull (w03)]]
+- [[Mine stuff (w04)]]
+- [[Black neko dreams (w05)]]
+- [[Doppelganger (w06)]]
+- [[Delirium (w07)]]
+- [[Sisters from Beyond (w08)]]
+- [[Draw Five (w09)]]
+- [[Rush Rush Hush (w10)]]
+- [[Apollyon Crisis (w11)]]
+- [[Delivery System (w12)]]
+- [[Calculation (w13)]]
+- [[Hold Me (w14)]]
+- [[Even or Odd (w15)]]
+- [[Runaway Pheromones (w16)]]
 
-### w02 - Berry Best Friend
+## Finale challenges
+- [[Hyper Random (w98)]]
+- [[True Purist Girl (w99)]]
 
-***
-
-### w03 - Pull and Pull
-
-***
-
-### w04 - Mine Stuff
-
-***
-
-### w05 - Black neko dreams
-
-***
-
-### w06 - Doppelganger
-
-***
-
-### w07 - Delirium
-
-***
-
-### w08 - Sisters from Beyond
-
-***
-
-### w09 - Draw Five
-
-***
-
-### w10 - Rush Rush Hush
-
-***
-
-### w11 - Apollyon Crisis
-
-***
-
-### w12 - Delivery System
-
-***
-
-### w13 - Calculation
-
-***
-
-### w14 - Hold Me
-
-***
-
-### w15 - Even or Odd
-
-***
-
-### w16 - Runaway Pheromones
-
-***
-
-### w98 - Hyper Random
-
-***
-
-### w99 - True Purist Girl
-
-***
-
-### wb1 - Pure Delirium vs Silence
-
-***
-
-### wb2 - Super Sensitive Richer-chan
+## Bonus challenges
+- [[True Silence vs Delirium (wb1)]]
+- [[Super-Sensitive Richer-chan (wb2)]]
