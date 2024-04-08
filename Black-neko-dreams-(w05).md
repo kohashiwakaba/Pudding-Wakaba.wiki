@@ -3,8 +3,8 @@ Black neko dreams is a [challenge](https://github.com/kohashiwakaba/Pudding-Waka
 ## Base info
 - **Black neko dreams**
 - **Challenge No.** : w05
-- **Character** : T.Lost - Blindfolded
-- **Starts With** : Plumy, Birthright x9
+- **Character** : T.Wakaba - Blindfolded
+- **Starts With** : Dead Cat, Guppy's Tail, Guppy's Collar, Incubus, **Eat Heart is removed**
 - **Permanent curses** : Lost
 - **Banned rooms** : Treasure rooms
 - **Extra Effects** : No HUD
