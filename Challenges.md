@@ -9,7 +9,7 @@ Unlike other mods, difficulty from P&W challenges isn't always harder than norma
 ## Main challenges
 - [[Electric Disorder (w01)]]
 - [[Berry Best Friend (w02)]]
-- [[Pull and Pull (w03)]]
+- ~~[[Pull and Pull (w03)]]~~ (Under construction)
 - [[Mine stuff (w04)]]
 - [[Black neko dreams (w05)]]
 - [[Doppelganger (w06)]]
