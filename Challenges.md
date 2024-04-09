@@ -23,6 +23,8 @@ Unlike other mods, difficulty from P&W challenges isn't always harder than norma
 - [[Hold Me (w14)]]
 - [[Even or Odd (w15)]]
 - [[Runaway Pheromones (w16)]]
+- ~~??? (w17)~~ (under construction)
+- ~~??? (w18)~~ (under construction)
 
 ## Finale challenges
 - [[Hyper Random (w98)]]
