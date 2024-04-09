@@ -6,7 +6,7 @@ Doppelganger is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wi
 - **Character** : Shiori - Blindfolded
 - **Starts With** : Micro Doppelganger, Dogma
 - **Permanent curses** : none
-- **Banned rooms** : Secret rooms
+- **Banned rooms** : Treasure rooms, Secret rooms
 - **Extra Effects** : Micro Doppelganger is the only book she can use, Micro Doppelganger also spawns only 1 MinIsaac on use.
 - **Goal** : Hush
 - **Unlocks** : Micro Doppelganger
