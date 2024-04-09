@@ -7,7 +7,7 @@
 - [[Rira|rira]] (Tainted)
 # Contents
 - [[Items|Items]]
-- Challenges
+- [[Challenges|Challenges]]
 - Curses
 # Configurations
 
