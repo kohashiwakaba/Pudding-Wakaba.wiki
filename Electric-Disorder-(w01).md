@@ -1,4 +1,4 @@
-Electric Disorder is a [[challenge|Challenges]] added into Pudding & Wakaba mod. In this challenge, all enemies are sped up as if under the "speed up" effect of the [Broken Watch](https://bindingofisaacrebirth.fandom.com/wiki/Broken_Watch). Isaac also has greatly increased movement speed. The Player character is blindfolded Wakaba, who starts with Eye of Clock and must defeat Mom. Completing challenge unlocks Eye of Clock.
+Electric Disorder is a [[challenge|Challenges]] added into Pudding & Wakaba mod.The Player character is blindfolded Wakaba, who starts with Eye of Clock and must defeat Mom. In this challenge, all enemies are sped up as if under the "speed up" effect of the [Broken Watch](https://bindingofisaacrebirth.fandom.com/wiki/Broken_Watch). Wakaba also has greatly increased movement speed. Completing challenge unlocks Eye of Clock.
 
 ## Base info
 - **Electric Disorder**
@@ -14,4 +14,9 @@ Electric Disorder is a [[challenge|Challenges]] added into Pudding & Wakaba mod.
 ## Difficulty
 - Overall Difficulty - ★ (Below normal run)
 
+Despite not having Treasure rooms, this challenge is considered as easy challenges due to Eye of Clock, and Wakaba Character, who has innate Homing tears.  The only problem you will encounter will be extreme move speed from Wakaba.
+
 ## Strategy
+- Getting an item that can break obstacles like [Thunder Thighs](https://bindingofisaacrebirth.fandom.com/wiki/Thunder_Thighs) or [Leo](https://bindingofisaacrebirth.fandom.com/wiki/Leo) will make the challenge trivial.
+- Be aware of Wakaba's position so lasers can be shot in the right direction to either get a direct hit or have it curve to hit enemies.
+- [Spectral tears](https://bindingofisaacrebirth.fandom.com/wiki/Tear_Effects#Spectral), such as from [Dead Dove](https://bindingofisaacrebirth.fandom.com/wiki/Dead_Dove) (found in [Angel Rooms](https://bindingofisaacrebirth.fandom.com/wiki/Angel_Room)), are also very helpful.
