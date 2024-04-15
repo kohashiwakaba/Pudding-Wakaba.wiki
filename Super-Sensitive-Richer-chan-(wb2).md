@@ -8,7 +8,7 @@ Super Sensitive Richer-chan is a bonus [challenge](https://github.com/kohashiwak
 - **Permanent curses** : none
 - **Banned rooms** : none
 - **Extra Effects** : Water-Flame only has 8 uses, but can be used anytime
-- **Goal** : Mother
+- **Goal** : The Beast
 
 ## Difficulty
 - Overall Difficulty - ★★★★ (Harder than normal run)
