@@ -14,4 +14,8 @@ Hold Me is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wiki/Ch
 ## Difficulty
 - Overall Difficulty - ★★★★ (Harder than normal run)
 
+As blindfolded, The only way to attack is using Lil Mao, who has a Brimstone ring. The damage of Brimstone ring scales with T.Cain's Damage stat. All items are also changed to Clover Shard, which gives T.Cain x1.11 Damage multiplier. This multiplier stacks each other.
+
+Like Tainted Forgotten, Using Recall retrieves Lil Mao to Tainted Cain.
+
 ## Strategy
