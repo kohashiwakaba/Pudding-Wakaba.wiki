@@ -14,4 +14,7 @@ Calculation is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wik
 ## Difficulty
 - Overall Difficulty - ★★★★ (Harder than normal run)
 
+Unlike normal T.Shiori run, exceeding the cost kills her instantly. Due to this, Conquering enemies/bosses that spawn enemies are extremely dangerous, and should be extra carefully as they also affect the cost.
+HUD shows remaining cost of Book of Conquest, rather than current cost.
+
 ## Strategy
