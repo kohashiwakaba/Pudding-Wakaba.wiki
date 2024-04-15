@@ -7,7 +7,31 @@
 - [[Rira|rira]] (Tainted)
 # Contents
 - [[Items|Items]]
-- [[Challenges|Challenges]]
+<details>
+<summary>[[Challenges|Challenges]]</summary>
+
+  - [[Electric Disorder (w01)]]
+  - [[Berry Best Friend (w02)]]
+  - ~~[[Pull and Pull (w03)]]~~
+  - [[Mine stuff (w04)]]
+  - [[Black neko dreams (w05)]]
+  - [[Doppelganger (w06)]]
+  - [[Delirium (w07)]]
+  - [[Sisters from Beyond (w08)]]
+  - [[Draw Five (w09)]]
+  - [[Rush Rush Hush (w10)]]
+  - [[Apollyon Crisis (w11)]]
+  - [[Delivery System (w12)]]
+  - [[Calculation (w13)]]
+  - [[Hold Me (w14)]]
+  - [[Even or Odd (w15)]]
+  - [[Runaway Pheromones (w16)]]
+  - [[Hyper Random (w98)]]
+  - [[True Purist Girl (w99)]]
+  - [[True Silence vs Delirium (wb1)]]
+  - [[Super-Sensitive Richer-chan (wb2)]]
+</details>
+
 - Curses
 # Configurations
 
