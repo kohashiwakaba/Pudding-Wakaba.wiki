@@ -20,4 +20,5 @@ The most difficult challenge here is defeating Mega Satan. Most enemies can be h
 
 ## Strategy
 - Due to Blindfold status, Bombs should be used for conquering bosses, rather that using it as a bomb.
+  - It might be better that conquering some weak enemies rather using bombs to kill them.
 - Conquering boss enemies are super helpful, as they have a lot of health.
