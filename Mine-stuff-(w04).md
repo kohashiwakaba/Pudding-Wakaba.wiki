@@ -17,7 +17,7 @@ Mine stuff is a [[challenge|Challenges]] added into Pudding & Wakaba mod. The Pl
 This challenge has huge differences whether player has applied REPENTOGON or not.
 
 If REPENTOGON is not applied, Cain's active item is locked with Notched Axe, preventing usage of other actives.
-If REPENTOGON is applied, Cain's main weapon is changed into Notched Axe. Actives can be used normally.
+If REPENTOGON is applied, Cain doesn't start with Notched Axe, but Cain's main weapon is changed into Notched Axe. Actives can be used normally.
 
 Non-RGON runs can be difficult due to locked active item. This also means Crafting into active item is worthless, as the crafted item changes into Notched Axe immediately.
 
