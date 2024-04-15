@@ -17,4 +17,9 @@ Even or Odd is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wik
 ## Difficulty
 - Overall Difficulty - ★★★ (Similar with normal run)
 
+The main difficulty in this challenge is that player has to 'challenge' to predict the item's quality. Sweets Catalog effect is changed to make the 'challenge' with the item pedestals. If the 'challenge' is succeded, Richer gets the item, or the item disappears if failed. Due to nature of the challenge, Curse of the Blind is not negated with Rabbit Ribbon, or other Wakaba's blind immunity items.
+
+Richer only need to predict whether the item quality is 2/4 or 1/3. Quality 0 items and active items do not appear in this challenge.
+
 ## Strategy
+- Boss rooms does not have Q4 items normally, meaning Boss pool has more odd items than even items.
