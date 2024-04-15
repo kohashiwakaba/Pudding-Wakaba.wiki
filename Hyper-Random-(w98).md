@@ -14,4 +14,11 @@ Hyper Random is a finale [challenge](https://github.com/kohashiwakaba/Pudding-Wa
 ## Difficulty
 - Overall Difficulty - ★★★★★ (Insane)
 
+The main difficulty of this challenge is constantly changing Wakaba's Forms. Wakaba in this challenge is extremely unstable. Any of getting hit, room clears, having 30 seconds swaps her Normal/Tainted form, as well as activating D100 **with all glitched items rerolled**.
+
 ## Strategy
+
+## Trivia
+
+- The concept of this challenge is **Ultra Hard + Tainted Lazarus + Pseudo D-100 ver. Tainted Eden**.
+  - Unlike Ultra Hard, this challenge does not have Curse of Labyrinth due to critical bug that prevents the challenge can be beaten.
