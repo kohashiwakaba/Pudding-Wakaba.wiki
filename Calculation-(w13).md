@@ -16,5 +16,6 @@ Calculation is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wik
 
 Unlike normal T.Shiori run, exceeding the cost kills her instantly. Due to this, Conquering enemies/bosses that spawn enemies are extremely dangerous, and should be extra carefully as they also affect the cost.
 HUD shows remaining cost of Book of Conquest, rather than current cost.
+The most difficult challenge here is defeating Mega Satan. Most enemies can be healed by Minerva's Aura, but there is a possibility that the enemies can be wiped by Mega Satan's laser attack.
 
 ## Strategy
