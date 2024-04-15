@@ -19,3 +19,5 @@ HUD shows remaining cost of Book of Conquest, rather than current cost.
 The most difficult challenge here is defeating Mega Satan. Most enemies can be healed by Minerva's Aura, but there is a possibility that the enemies can be wiped by Mega Satan's laser attack.
 
 ## Strategy
+- Due to Blindfold status, Bombs should be used for conquering bosses, rather that using it as a bomb.
+- Conquering boss enemies are super helpful, as they have a lot of health.
