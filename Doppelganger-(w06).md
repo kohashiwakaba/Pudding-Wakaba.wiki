@@ -14,4 +14,6 @@ Doppelganger is a [challenge](https://github.com/kohashiwakaba/Pudding-Wakaba/wi
 ## Difficulty
 - Overall Difficulty - ★★★ (Similar with normal run)
 
+Minissac's targeting function works differently in this challenge, due to Minisaacs do not target some enemies at all. And thanks to tear bonuses of Book of Shiori, Minissacs will fire Shiori's tears.
+
 ## Strategy
