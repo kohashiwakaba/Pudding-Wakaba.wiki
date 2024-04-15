@@ -18,6 +18,8 @@ The main difficulty of this challenge is constantly changing Wakaba's Forms. Wak
 
 ## Strategy
 
+- Try to watch the charge of Wakaba's Curfew item, which indicates the form and remaining time to be rerolled.
+
 ## Trivia
 
 - The concept of this challenge is **Ultra Hard + Tainted Lazarus + Pseudo D-100 ver. Tainted Eden**.
