@@ -24,3 +24,4 @@ Richer only need to predict whether the item quality is 2/4 or 1/3. Quality 0 it
 ## Strategy
 - Boss rooms does not have Q4 items normally, meaning Boss pool has more odd items than even items.
 - Shop items and Devil deals can be taken with free if 'challenge' is succeded.
+  - Shops are banned in this challenge, but items for sale can be appeared though.
