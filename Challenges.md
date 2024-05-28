@@ -31,5 +31,5 @@ Unlike other mods, difficulty from P&W challenges isn't always harder than norma
 - [[True Purist Girl (w99)]]
 
 ## Bonus challenges
-- [[True Silence vs Delirium (wb1)]]
+- ~~[[True Silence vs Delirium (wb1)]]~~ (Under construction)
 - [[Super-Sensitive Richer-chan (wb2)]]
