@@ -37,6 +37,7 @@
 
 # API Docs
 - [[Book of Shiori|Adding Book of Shiori function]]
+- [[Inventory Descriptions|Inventory Descriptions functions]]
 
 ***
 
