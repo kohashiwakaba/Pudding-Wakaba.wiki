@@ -1,14 +1,20 @@
 Inventory Descriptions is one of exclusive/standalone feature from Pudding & Wakaba. Before Item Reminder is reworked in EID, Inventory Descriptions were used for held passive items and item wisps.
 
-## Adding player descriptions
+## Descriptions for Inventory Descriptions
 
-## Adding curse descriptions
+### Adding player descriptions
 
-## Adding/removing defaults
+### Adding curse descriptions
 
-## Adding/removing blacklists
+## Defaults and Blacklists
 
-## Entry Structure
+### Adding/removing defaults
+
+### Adding/removing blacklists
+
+## Managing with Entries
+
+### Entry Structure
 
 An description entry consists following values : 
 
@@ -23,9 +29,9 @@ local entries = {
 ```
 This list consists of single entry that shows in list.
 
-## Loading predefined entries
+### Loading predefined entries
 
-## Creating/Showing custom entries
+### Creating/Showing custom entries
 
 ## Callbacks
 
