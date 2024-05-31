@@ -45,7 +45,7 @@ local entries = {
         Variant = 100,
         SubType = 182,
         -- Below values are optional
-        AllowModifiers = true, -- determine to apply EID modifiers
+        AllowModifiers = true, -- determine to apply EID modifiers, defaults to true
         Icon = "{{Collectible182}}", -- EIDString format for main icon
         LeftIcon = "{{Quality4}}", -- EIDString format for left icon, used for Quality. In grid mode, shows on top left on the list
         ExtraIcon = "{{Quality4}}", -- EIDString format for right icon, prepended from ListPrimaryTitle value. In grid mode, shows on bottom right on the list
