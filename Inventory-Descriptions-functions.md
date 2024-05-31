@@ -91,11 +91,19 @@ Returns entries list that has Lemegeton Wisps descriptions by all current player
 
 ### InventoryDesctriptions:showEntries(entries `InvDescEntry[]`, listType? `"list" or "grid"`, stopTimer? `boolean = true`, listOnly? `boolean = true`)
 
+Defines and shows custom entries,
+- `listType` defines which mode should be applied. This ignores mod settings.
+- `listOnly` defines whether only list should be shown or not.
+
 ### InventoryDesctriptions:ResetEntries()
+
+Closes list and resets entries.
 
 ## Retriving current entries
 
 ### InventoryDesctriptions:CurrentEntries()
+
+Returns `InvDescEntry[]` that is shown in the screen. This includes overflowed entries.
 
 # Callbacks
 
