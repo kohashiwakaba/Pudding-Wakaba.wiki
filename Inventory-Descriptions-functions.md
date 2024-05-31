@@ -19,17 +19,17 @@ EID:AddIconToObject(InvDescEIDType.CURSE, InvdescEIDVariant.DEFAULT, curse, "Cur
 
 ## Adding/removing defaults
 
-### InventoryDesctriptions:addDefault(category, target, entry)
+### InventoryDesctriptions:addDefault(category `InventoryDescType`, target `PlayerType`, entry `EntitySubType`)
 
-### InventoryDesctriptions:removeDefault(category, target, entry)
+### InventoryDesctriptions:removeDefault(category `InventoryDescType`, target `PlayerType`, entry `EntitySubType`)
 
 ## Adding/removing blacklists
 
-### InventoryDesctriptions:addBlacklist(category, target, entry)
+### InventoryDesctriptions:addBlacklist(category `InventoryDescType`, target `PlayerType`, entry `EntitySubType`)
 
-### InventoryDesctriptions:hasBlacklist(category, target, entry)
+### InventoryDesctriptions:hasBlacklist(category `InventoryDescType`, target `PlayerType`, entry `EntitySubType`)
 
-### InventoryDesctriptions:removeBlacklist(category, target, entry)
+### InventoryDesctriptions:removeBlacklist(category `InventoryDescType`, target `PlayerType`, entry `EntitySubType`)
 
 # Managing with Entries
 
@@ -52,21 +52,40 @@ This list consists of single entry that shows in list.
 
 ### InventoryDesctriptions:getPlayers()
 
+Returns entries list that has player descriptions.
+
 ### InventoryDesctriptions:getDefaults()
+
+Returns entries list that has default descriptions with current players.
 
 ### InventoryDesctriptions:getCurses()
 
+Returns entries list that has curse descriptions in current floor.
+
 ### InventoryDesctriptions:getHeldActives()
+
+Returns entries list that has active descriptions by all current players.
 
 ### InventoryDesctriptions:getHeldCards()
 
+Returns entries list that has card descriptions by all current players.
+
 ### InventoryDesctriptions:getHeldPills()
+
+Returns entries list that has pill descriptions by all current players.
 
 ### InventoryDesctriptions:getPassives()
 
+Returns entries list that has passive descriptions by all current players.
+If REPENTOGON and `History List` option is enabled, entries list that has history descriptions by all current players.
+
 ### InventoryDesctriptions:getTrinkets()
 
+Returns entries list that has trinket descriptions by all current players.
+
 ### InventoryDesctriptions:getItemWisps()
+
+Returns entries list that has Lemegeton Wisps descriptions by all current players.
 
 ## Creating/Showing custom entries
 
