@@ -43,6 +43,14 @@ local entries = {
         Type = 5,
         Variant = 100,
         SubType = 182,
+        -- Below values are optional
+        AllowModifiers = true, -- determine to apply EID modifiers,
+        Icon = {{Collectible182}} -- EIDString format for main icon,
+        LeftIcon = {{Quality4}} -- EIDString format for left icon, used for Quality. In grid mode, shows on top left on the list,
+        ExtraIcon = {{Quality4}} -- EIDString format for right icon, prepended from ListPrimaryTitle value. In grid mode, shows on bottom right on the list,
+        ListPrimaryTitle = "Sacred Heart" -- EIDString format for primary list name. If not set, EID Object name are shown,
+        ListSecondaryTitle = "Pudding & Wakaba" -- EIDString format for secondary list name. If not set, mod name are shown,
+        InnerText = "182" -- String format for inner icon text. If not set, Collectible ID are shown for collectibles,
     }
 }
 ```
