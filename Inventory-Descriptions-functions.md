@@ -36,6 +36,7 @@ EID:AddIconToObject(InvDescEIDType.CURSE, InvdescEIDVariant.DEFAULT, curse, "Cur
 ## Entry Structure
 
 An description entry consists following values : 
+![image](https://github.com/kohashiwakaba/Pudding-Wakaba/assets/37092106/e4d1e231-5506-4df6-bcdf-e8b2d6946c73)
 
 ```lua
 local entries = {
